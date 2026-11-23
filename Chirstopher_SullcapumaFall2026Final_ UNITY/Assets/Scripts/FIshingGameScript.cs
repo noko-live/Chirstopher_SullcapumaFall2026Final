@@ -1,0 +1,102 @@
+using UnityEngine;
+using System.Collections.Generic;
+
+public class FishingGameScript : MonoBehaviour
+{
+
+    public List<FishClass> Epi_Fish;
+    public List<FishClass> Meso_Fish;
+    public List<FishClass> Bathy_Fish;
+    public List<FishClass> Abyssal_Fish;
+    public List<FishClass> Trench_Fish;
+
+
+
+    [ContextMenu("Get Random Fish")]
+    public void GetLevel0_FishPool()
+    {
+        GetRandomFish(SetFishingPool(100, 45, 10, 0, 0));
+    }
+
+    List<float> SetFishingPool(float Epi_Chance, float Meso_Chance, float Bathy_Chance, float Abyssal_Chance, float Trench_Chance)
+    {
+        float Total_Odds = Epi_Chance + Meso_Chance + Bathy_Chance + Abyssal_Chance + Trench_Chance;
+
+
+        List<float> chanceList = new List<float>();
+
+        chanceList.Add(Epi_Chance);
+        chanceList.Add(Meso_Chance);
+        chanceList.Add(Bathy_Chance);
+        chanceList.Add(Abyssal_Chance);
+        chanceList.Add(Trench_Chance);
+
+
+        return chanceList;
+    }
+
+    FishClass GetRandomFish(List<float> chanceList)
+    {
+
+        float randomDigit = Mathf.Round(Random.Range(1, 101));
+        int finalType = 0;
+
+
+        int i = 0;
+        foreach (float odd in chanceList)
+        {
+            i++;
+
+            if (randomDigit <= odd)
+            {
+                finalType = i;
+            }
+        }
+
+        FishClass caughtF;
+
+        switch (finalType)
+        {
+            case 1:
+                caughtF = GetRandom_Epi();
+                Debug.Log(caughtF.getName() + " (Epi) " + "["+randomDigit+"]," +  " fish pulled" );
+
+                break;
+            case 2:
+                caughtF = GetRandom_Meso();
+                Debug.Log(caughtF.getName() + " (Meso) " + "["+randomDigit+"]," +  " fish pulled");
+                break;
+            case 3:
+                caughtF = GetRandom_Bathy();
+                Debug.Log(caughtF.getName() + " (Bathy) " + "["+randomDigit+"]," +   " fish pulled");
+                break;
+            case 4:
+                caughtF = GetRandom_Abyssal();
+                Debug.Log(caughtF.getName() + " (Abyssal) " + "["+randomDigit+"]," +   " fish pulled");
+                break;
+            case 5:
+                caughtF = GetRandom_Trench();
+                Debug.Log(caughtF.getName() + " (Trench) " + "["+randomDigit+"]," +   " fish pulled");
+                break;
+            default:
+                Debug.Log("Fail to catch");
+                break;
+        }
+        return null;
+
+    }
+
+    #region Random Fish Type Grabber
+    FishClass GetRandom_Epi() { return Epi_Fish[Random.Range(0, Epi_Fish.Count)]; }
+    FishClass GetRandom_Meso() { return Meso_Fish[Random.Range(0,Meso_Fish.Count)];}
+    FishClass GetRandom_Bathy() { return Bathy_Fish[Random.Range(0, Bathy_Fish.Count)]; }
+    FishClass GetRandom_Abyssal() { return Abyssal_Fish[Random.Range(0, Abyssal_Fish.Count)]; }
+    FishClass GetRandom_Trench() { return Trench_Fish[Random.Range(0, Trench_Fish.Count)]; }
+    #endregion
+
+
+
+
+
+
+}

@@ -8,7 +8,7 @@ public class PlayerMove_Script : MonoBehaviour
 
     public Rigidbody myRB;
     public float playerSpeed;
-    float basePlayerSpeed = 4f;
+    //float basePlayerSpeed = 4f;
     Vector3 moveDirection;
 
     public Transform orientation;
