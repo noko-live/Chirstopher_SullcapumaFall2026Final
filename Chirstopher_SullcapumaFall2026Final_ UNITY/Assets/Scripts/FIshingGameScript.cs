@@ -95,7 +95,24 @@ public class FishingGameScript : MonoBehaviour
     #endregion
 
 
+    /*
 
+    totalOdds;
+
+
+    fish1 = 30f
+    fish2 = 6f
+
+    36;
+
+    30/36 = #
+    6/36 = #
+
+
+    
+    */
+
+    
 
 
 
