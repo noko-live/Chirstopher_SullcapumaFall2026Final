@@ -1,35 +1,37 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.3/respin/6000.3.5f1-a1ec4b2f2d19' branch; Version is '6000.3.5f2 (3fa8bc678cb0) revision 4171964'; Using compiler version '194234433'; Build Type 'Release'
-OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'en' Physical Memory: 49077 MB
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Chris" at "2026-11-30T17:16:04.8667773Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-csullca000" at "2026-12-01T20:37:40.8429076Z"
+OS: 'Windows 11  (10.0.26100) Enterprise' Language: 'en' Physical Memory: 32485 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-11-30T17:16:04Z
+Date: 2026-12-01T20:37:40Z
 
 COMMAND LINE ARGUMENTS:
-D:\6000.3.5f2\Editor\Unity.exe
+C:\Program Files\Unity\Hub\Editor\6000.3.5f2\Editor\Unity.exe
 -adb2
 -batchMode
 -noUpm
 -name
 AssetImportWorker1
 -projectPath
-D:/Users/Chris/Downloads/Unity Stuff/EldrichSimDDG3/Chirstopher_SullcapumaFall2026Final_ UNITY
+C:/Users/csullca000/Documents/GitHub/Chirstopher_SullcapumaFall2026Final/Chirstopher_SullcapumaFall2026Final_ UNITY
 -logFile
 Logs/AssetImportWorker1.log
 -srvPort
-56862
+56201
+-licensingIpc
+LicenseClient-csullca000
 -job-worker-count
-7
+15
 -background-job-worker-count
 8
 -gc-helper-count
 1
 -name
 AssetImport
-Successfully changed project path to: D:/Users/Chris/Downloads/Unity Stuff/EldrichSimDDG3/Chirstopher_SullcapumaFall2026Final_ UNITY
-D:/Users/Chris/Downloads/Unity Stuff/EldrichSimDDG3/Chirstopher_SullcapumaFall2026Final_ UNITY
+Successfully changed project path to: C:/Users/csullca000/Documents/GitHub/Chirstopher_SullcapumaFall2026Final/Chirstopher_SullcapumaFall2026Final_ UNITY
+C:/Users/csullca000/Documents/GitHub/Chirstopher_SullcapumaFall2026Final/Chirstopher_SullcapumaFall2026Final_ UNITY
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
     "memorysetup-temp-allocator-size-audio-worker=65536"
@@ -65,17 +67,14 @@ D:/Users/Chris/Downloads/Unity Stuff/EldrichSimDDG3/Chirstopher_SullcapumaFall20
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [7616]  Target information:
+Player connection [26436]  Target information:
 
-Player connection [7616]  * "[IP] 192.168.1.24 [Port] 0 [Flags] 2 [Guid] 114624530 [EditorId] 114624530 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-05384SC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [26436]  * "[IP] 134.74.50.72 [Port] 0 [Flags] 2 [Guid] 4191760048 [EditorId] 4191760048 [Version] 1048832 [Id] WindowsEditor(7,GAME59299J220B) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [7616] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [7616] Host joined alternative multi-casting on [225.0.0.222:34997]...
-JobSystem: Creating JobQueue using job-worker-count value 7
+Player connection [26436] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [26436] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 15
 Input System module state changed to: Initialized.
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 18968, path: "D:/Downloads/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
-[Licensing::Module] LicensingClient has failed validation; ignoring
-[Licensing::Client] Error: Unexpected message Type: ApiErrorResponse, expected: HandshakeResponse
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
 Library Redirect Path: Library/
@@ -85,62 +84,71 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 84.66 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 1.62 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.5f2 (3fa8bc678cb0)
-[Subsystems] Discovering subsystems at path D:/6000.3.5f2/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path D:/Users/Chris/Downloads/Unity Stuff/EldrichSimDDG3/Chirstopher_SullcapumaFall2026Final_ UNITY/Assets
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/csullca000/Documents/GitHub/Chirstopher_SullcapumaFall2026Final/Chirstopher_SullcapumaFall2026Final_ UNITY/Assets
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
 Direct3D:
     Version:  Direct3D 11.0 [level 11.1]
-    Renderer: NVIDIA GeForce RTX 3070 (ID=0x2488)
+    Renderer: NVIDIA GeForce RTX 4080 SUPER (ID=0x2702)
     Vendor:   NVIDIA
-    VRAM:     8017 MB
-    Driver:   32.0.16.1062
+    VRAM:     16045 MB
+    Driver:   32.0.16.1060
 Initialize mono
-Mono path[0] = 'D:/6000.3.5f2/Editor/Data/Managed'
-Mono path[1] = 'D:/6000.3.5f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
-Mono config path = 'D:/6000.3.5f2/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56892
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56096
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
-Register platform support module: D:/6000.3.5f2/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
-Register platform support module: D:/6000.3.5f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.019966 seconds.
-- Loaded All Assemblies, in  1.407 seconds
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004112 seconds.
+- Loaded All Assemblies, in  0.396 seconds
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              dfac40cede2d40b6b97b8ff6ea524f2e
+  Correlation Id:          6cba8ef6e316bbbb6597579d83c5951d
+  External correlation Id: 5127905144115954124
+  Machine Id:              tF3vA4qevV8tkaBA+w8Cec3+mYk=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-csullca000" (connect: 0.00s, validation: 0.00s, handshake: 1.36s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-csullca000-notifications" at "2026-12-01T20:37:42.2013777Z"
+[Licensing::Module] Licensing Background thread has ended after 1.36s
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.813 seconds
-Domain Reload Profiling: 2197ms
-	BeginReloadAssembly (359ms)
+- Finished resetting the current domain, in  0.424 seconds
+Domain Reload Profiling: 817ms
+	BeginReloadAssembly (119ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (57ms)
-	RebuildNativeTypeToScriptingClass (22ms)
-	initialDomainReloadingComplete (118ms)
-	LoadAllAssembliesAndSetupDomain (828ms)
-		LoadAssemblies (334ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (52ms)
+	LoadAllAssembliesAndSetupDomain (177ms)
+		LoadAssemblies (115ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (823ms)
-			TypeCache.Refresh (821ms)
-				TypeCache.ScanAssembly (607ms)
+		AnalyzeDomain (175ms)
+			TypeCache.Refresh (173ms)
+				TypeCache.ScanAssembly (157ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (813ms)
+	FinalizeReload (424ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (736ms)
+		SetupLoadedEditorAssemblies (372ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (108ms)
-			SetLoadedEditorAssemblies (9ms)
-			BeforeProcessingInitializeOnLoad (219ms)
-			ProcessInitializeOnLoadAttributes (257ms)
-			ProcessInitializeOnLoadMethodAttributes (143ms)
+			InitializePlatformSupportModulesInManaged (54ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (91ms)
+			ProcessInitializeOnLoadAttributes (148ms)
+			ProcessInitializeOnLoadMethodAttributes (74ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -152,32 +160,27 @@ Import Worker Mode flag is 0x00
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 Begin MonoManager ReloadAssembly
-[Licensing::Module] Licensing is not yet initialized.
-[Licensing::Client] Error: Timed-out after 30.00s, waiting for HandshakeResponse
-[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Chris"
-[Licensing::IpcConnector] LicenseClient-Chris channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Chris-6000.3.5" at "2026-11-30T17:16:35.0029544Z"
-[Licensing::Client] Handshaking with LicensingClient:
-  Version:                 1.17.4+4293ba1
-  Session Id:              dec400ac6fc64292baa67333db7573ef
-  Correlation Id:          dc25fa49f34613cfa724f094a9cc168d
-  External correlation Id: 364550201219094750
-  Machine Id:              AUlKF2kYOlGp3q33saK6Ja1WNaI=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Chris-6000.3.5" (connect: 0.00s, validation: 0.01s, handshake: 5.09s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Chris-6000.3.5-notifications" at "2026-11-30T17:16:40.1097012Z"
-[Licensing::Module] Licensing Background thread has ended after 35.24s
-[Licensing::Module] Licensing is initialized (took 30.62s).
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
-  Id: F4-TYVW-5KQE-M2T7-AKNH-XXXX
+  Id: 2474229745766-UnityPersXXXX
   Product: Unity Personal
-  Type: ULF
+  Type: Assigned
   Expiration: Unlimited
-- Loaded All Assemblies, in 32.067 seconds
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\csullca000\Documents\GitHub\Chirstopher_SullcapumaFall2026Final\Chirstopher_SullcapumaFall2026Final_ UNITY\Library\PackageCache\com.unity.visualscripting@191c0d7e3b69\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <1eb9db207454431c84a47bcd81e79c37>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <1eb9db207454431c84a47bcd81e79c37>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <b95741d8534d46b7b21ea8475977e676>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <b95741d8534d46b7b21ea8475977e676>:0 
+
+- Loaded All Assemblies, in  0.743 seconds
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 1.89 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 0.71 ms, found 3 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
@@ -193,66 +196,250 @@ Package Manager log level set to [2]
 [MODES] Loading mode Default (0) for mode-current-id-EldritchSimGame7
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.216 seconds
-Domain Reload Profiling: 33250ms
-	BeginReloadAssembly (30996ms)
+- Finished resetting the current domain, in  0.817 seconds
+Domain Reload Profiling: 1547ms
+	BeginReloadAssembly (186ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (8ms)
+		DisableScriptedObjects (7ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (43ms)
-	RebuildCommonClasses (44ms)
-	RebuildNativeTypeToScriptingClass (17ms)
-	initialDomainReloadingComplete (76ms)
-	LoadAllAssembliesAndSetupDomain (900ms)
-		LoadAssemblies (782ms)
+		CreateAndSetChildDomain (30ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (40ms)
+	LoadAllAssembliesAndSetupDomain (456ms)
+		LoadAssemblies (257ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (358ms)
-			TypeCache.Refresh (225ms)
-				TypeCache.ScanAssembly (200ms)
-			BuildScriptInfoCaches (112ms)
-			ResolveRequiredComponents (16ms)
-	FinalizeReload (1216ms)
+		AnalyzeDomain (299ms)
+			TypeCache.Refresh (185ms)
+				TypeCache.ScanAssembly (172ms)
+			BuildScriptInfoCaches (103ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (818ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (951ms)
+		SetupLoadedEditorAssemblies (623ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
+			InitializePlatformSupportModulesInManaged (2ms)
 			SetLoadedEditorAssemblies (5ms)
-			BeforeProcessingInitializeOnLoad (335ms)
-			ProcessInitializeOnLoadAttributes (460ms)
-			ProcessInitializeOnLoadMethodAttributes (126ms)
-			AfterProcessingInitializeOnLoad (22ms)
-			EditorAssembliesLoaded (0ms)
+			BeforeProcessingInitializeOnLoad (127ms)
+			ProcessInitializeOnLoadAttributes (376ms)
+			ProcessInitializeOnLoadMethodAttributes (106ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (1ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (7ms)
+		AwakeInstancesAfterBackupRestoration (17ms)
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
-Refreshing native plugins compatible for Editor in 2.39 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 1.84 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 18 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6978 unused Assets / (4.9 MB). Loaded Objects now: 7798.
-Memory consumption went from 148.3 MB to 143.4 MB.
-Total: 16.289400 ms (FindLiveObjects: 1.271000 ms CreateObjectMapping: 1.303800 ms MarkObjects: 9.192400 ms  DeleteObjects: 4.521500 ms)
+Unloading 7041 unused Assets / (3.6 MB). Loaded Objects now: 7861.
+Memory consumption went from 165.1 MB to 161.5 MB.
+Total: 12.813200 ms (FindLiveObjects: 1.042800 ms CreateObjectMapping: 0.481200 ms MarkObjects: 9.739700 ms  DeleteObjects: 1.548000 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 3412.523723 seconds.
-  path: Assets/Objects/Fishing Rod/NML.png
-  artifactKey: Guid(55158a21fa48ba34d8235f28f009609f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Fishing Rod/NML.png using Guid(55158a21fa48ba34d8235f28f009609f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9776d82ccfa427261b98ee515adb2776') in 0.1722902 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Scripts/Fish Folder/Trench/Her.asset
-  artifactKey: Guid(35abf909efb415445aa92201412d4d0d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/Fish Folder/Trench/Her.asset using Guid(35abf909efb415445aa92201412d4d0d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8f60b451c5bff0998c6cccb834fbc6bf') in 0.0350106 seconds
+  Time since last request: 1291802.705573 seconds.
+  path: Assets/Animations/Crane_LowerLineToBoat.anim
+  artifactKey: Guid(a44602413cc7f1343afe325fd32ded50) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Animations/Crane_LowerLineToBoat.anim using Guid(a44602413cc7f1343afe325fd32ded50) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '15a1803e1deb4c65fc71f705d448e880') in 0.1058476 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000022 seconds.
+  path: Assets/Objects/Boats Cran _01/Boats Cran _01/Blacktop_New.png
+  artifactKey: Guid(320076d332c35504fa612339d8e06739) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/Blacktop_New.png using Guid(320076d332c35504fa612339d8e06739) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6d8cb8e99c8317a2ed5f72d452af9ba9') in 0.0453266 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Objects/Boats Cran _01/Boats Cran _01/2023-03-26_230332.jpg
+  artifactKey: Guid(1dd984b3816807d4cbf0a54b183520f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/2023-03-26_230332.jpg using Guid(1dd984b3816807d4cbf0a54b183520f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e5e71dea6be37496742042a08ad1d5a6') in 0.0101903 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler.zip
+  artifactKey: Guid(e26dd732c37f1d4499627aa0d32c46cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler.zip using Guid(e26dd732c37f1d4499627aa0d32c46cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0e7d87ac949db8a51e471558a9999354') in 0.0031377 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Objects/Boats Cran _01/Boats Cran _01/Boats Cran_01.obj
+  artifactKey: Guid(258bdec2380583746aead631a7c0a390) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/Boats Cran_01.obj using Guid(258bdec2380583746aead631a7c0a390) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0c7258abb50084e599f91333476b5cfe') in 0.108782 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 27
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Music/BellSound.mp3
+  artifactKey: Guid(3b4cf2e975934bc4dbec6b82443b6474) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Music/BellSound.mp3 using Guid(3b4cf2e975934bc4dbec6b82443b6474) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f27dae622a15d422441c820605e5be88') in 0.0229274 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Scenes/Game Scene.unity
+  artifactKey: Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Game Scene.unity using Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1b00294cde8ce7c5d41f59f6dffcdc59') in 0.0086827 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Objects/Boats Cran _01.zip
+  artifactKey: Guid(bb243bc750473c04aa9c2ea807ec96d4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/Boats Cran _01.zip using Guid(bb243bc750473c04aa9c2ea807ec96d4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4fcfb67e65b7d33a9e8ba441cd08d052') in 0.0057101 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Scripts/GameManager_Script.cs
+  artifactKey: Guid(2fe5b6d00965c8c4296705caef4455e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/GameManager_Script.cs using Guid(2fe5b6d00965c8c4296705caef4455e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '45d9d0992cca933c1da37cdf377c2ff9') in 0.0034216 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Scripts/PlayerHandling_Script.cs
+  artifactKey: Guid(179eb6049378b6b4989d4997918fdffd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/PlayerHandling_Script.cs using Guid(179eb6049378b6b4989d4997918fdffd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1ccb4365271f8aee1a815bcf97dae6ed') in 0.0032432 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Misc/Josh-WaterBouancy/Water2.mat
+  artifactKey: Guid(3657ae68c7d5fdc42aa5b7600befd732) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Misc/Josh-WaterBouancy/Water2.mat using Guid(3657ae68c7d5fdc42aa5b7600befd732) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4392bab90c8aa85bfc9a0c4656afbdc2') in 0.0072066 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Animations/Crane_DropLine.anim
+  artifactKey: Guid(1ee57ef603f099846b9c86a0b6878189) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Animations/Crane_DropLine.anim using Guid(1ee57ef603f099846b9c86a0b6878189) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c0f32f6f7470bbd73a545c52ec65e022') in 0.0050197 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/pier_night.tscn
+  artifactKey: Guid(8b0a9be588401ef4cac263d55bbb0734) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/pier_night.tscn using Guid(8b0a9be588401ef4cac263d55bbb0734) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '56d40b2dc877b9456d5efcd3eff7677b') in 0.0059918 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/fly_camera.gd
+  artifactKey: Guid(ae48f1775e7fc244c80a2a9680611adc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/fly_camera.gd using Guid(ae48f1775e7fc244c80a2a9680611adc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '036e1b45662430c6af483d2ec9455ee5') in 0.0048158 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Fish Folder/Abyssal/Forager.asset
+  artifactKey: Guid(67edfdc5051fd9447b6104d5cbf72a37) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Fish Folder/Abyssal/Forager.asset using Guid(67edfdc5051fd9447b6104d5cbf72a37) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8add561389fffbe3b79f8d7486e90f0c') in 0.02454 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Objects/Boats Cran _01/Boats Cran _01/Boats Cran_01.dae
+  artifactKey: Guid(60d06ea74d7e5ba41989bb5c0dd9a5cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/Boats Cran_01.dae using Guid(60d06ea74d7e5ba41989bb5c0dd9a5cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '62a611bf055753eab7d73fc0c2484d32') in 0.0328693 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 147
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Misc/Settings/SampleSceneProfile.asset
+  artifactKey: Guid(10fc4df2da32a41aaa32d77bc913491c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Misc/Settings/SampleSceneProfile.asset using Guid(10fc4df2da32a41aaa32d77bc913491c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7a5b9e9fbfd6c9dc4916b06feeb3fffc') in 0.0057381 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/items.png
+  artifactKey: Guid(9338b733f09f91a4e88114d7c74dd547) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/items.png using Guid(9338b733f09f91a4e88114d7c74dd547) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8a9b53f6d2dfc9594ba1b37a64fa88b1') in 0.0063674 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Shaders/Readme.asset
+  artifactKey: Guid(8105016687592461f977c054a80ce2f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Shaders/Readme.asset using Guid(8105016687592461f977c054a80ce2f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e5a29812c322816efae516322ad1c022') in 0.0056531 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Objects/Fishing Rod/NML.png
+  artifactKey: Guid(55158a21fa48ba34d8235f28f009609f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/Fishing Rod/NML.png using Guid(55158a21fa48ba34d8235f28f009609f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6cce49de2a2890b6ab7a58cb4bf16edd') in 0.0114379 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/poster.png
+  artifactKey: Guid(26121384f3138934d965b613e18964e3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/poster.png using Guid(26121384f3138934d965b613e18964e3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '48eeea5fef355ec7f954e48dd9b16d96') in 0.0089403 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Objects/wooden-boat/textures/Boat___Base_color.png
+  artifactKey: Guid(8fb709f102734dc4a8ea9da93bb7452d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/wooden-boat/textures/Boat___Base_color.png using Guid(8fb709f102734dc4a8ea9da93bb7452d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd44a8185e7625f0022c10d626aa6aeb6') in 0.0075695 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Scripts/FIshingGameScript.cs
+  artifactKey: Guid(c1b1e56100b77024ab86950b3327a3e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/FIshingGameScript.cs using Guid(c1b1e56100b77024ab86950b3327a3e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'acc75dfbd4822c33c77ba8e3e35f92cb') in 0.0046628 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Scripts/FishOnBoat_Script.cs
+  artifactKey: Guid(d8e23b0c7c4da6241a5ca1b504b3ebd3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/FishOnBoat_Script.cs using Guid(d8e23b0c7c4da6241a5ca1b504b3ebd3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b021d5ca88df0519c663fab55aef800d') in 0.0045584 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Objects/Boats Cran _01/Boats Cran _01/1-141121231547.jpg
+  artifactKey: Guid(ca640b48a56010b479870cd115475891) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/1-141121231547.jpg using Guid(ca640b48a56010b479870cd115475891) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '46f3f74b8635ff8ae6cff475b041e67b') in 0.0069446 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000084 seconds.
   path: Assets/Objects/Water/IgniteCoders/Simple Water Shader/Info/Readme.asset
   artifactKey: Guid(83c2ed844a8c74b779a4c823d16594b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
 Start importing Assets/Objects/Water/IgniteCoders/Simple Water Shader/Info/Readme.asset using Guid(83c2ed844a8c74b779a4c823d16594b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)Unable to parse file Assets/Objects/Water/IgniteCoders/Simple Water Shader/Info/Readme.asset: [Parser Failure at line 29: Expect ':' between key and value within mapping]
@@ -266,65 +453,188 @@ UnityEditor.AssetImporters.ScriptedImporter:GenerateAssetData (UnityEditor.Asset
 
 [C:\build\output\unity\unity\Runtime\Serialize\TransferFunctions\YAMLRead.cpp line 166]
 
- -> (artifact id: '43b5e5412a589c0b431153ac08b00da5') in 0.0205276 seconds
+ -> (artifact id: 'f6c6242d6f3ba4ab3d4001990e69ad1a') in 0.0085089 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Objects/PolyPackBoats.png
+  artifactKey: Guid(c27f6f4c43ee1fe498313843b6e548ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PolyPackBoats.png using Guid(c27f6f4c43ee1fe498313843b6e548ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '84ed8aca9d84334d434ae68125155c25') in 0.0075416 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Objects/Boats Cran _01/Boats Cran _01/Boats_Cran_01.mtl
+  artifactKey: Guid(771d2b15779bb0f438a6f11ff8956012) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/Boats_Cran_01.mtl using Guid(771d2b15779bb0f438a6f11ff8956012) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f705ff966718f8ffa7d0559eb4965a49') in 0.0045378 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Objects/wooden-boat.zip
+  artifactKey: Guid(48dabeb822481084eadc8af1b75c266a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/wooden-boat.zip using Guid(48dabeb822481084eadc8af1b75c266a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1cdadef5c3280d6c86171592dbe64890') in 0.0044745 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/station/diving_helmet/diving_helmet.png
+  artifactKey: Guid(251db2abd2d7c2e46829637cfff5f622) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/station/diving_helmet/diving_helmet.png using Guid(251db2abd2d7c2e46829637cfff5f622) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e167457c21620194e5a8947321207872') in 0.0097354 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/docks/lobster_trap.glb
+  artifactKey: Guid(97515a8289b598440a899f4908a60c4d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/docks/lobster_trap.glb using Guid(97515a8289b598440a899f4908a60c4d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '99e88faa3c83a860c5c9442fba97a083') in 0.0029577 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/boats/ship_wheel/ship_wheel.obj
+  artifactKey: Guid(045a09f70b947f743954c1a7538b8241) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/boats/ship_wheel/ship_wheel.obj using Guid(045a09f70b947f743954c1a7538b8241) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '70826860a598b304d9132c1284e7b09c') in 0.0079402 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/abyss/barnacle_cluster/barnacle_cluster.png
+  artifactKey: Guid(1b50c2cb60b52054ca9a113af5bf9d1e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/abyss/barnacle_cluster/barnacle_cluster.png using Guid(1b50c2cb60b52054ca9a113af5bf9d1e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7fc423ea99214d7bc46a54d18c3688e1') in 0.0085385 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/bollard_iron/bollard_iron.png
+  artifactKey: Guid(169d738b357d48a409b6d3b64da2066a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/bollard_iron/bollard_iron.png using Guid(169d738b357d48a409b6d3b64da2066a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c8175b2e59b5c009bfc1388883604489') in 0.0070374 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/docks/bollard_iron.glb
+  artifactKey: Guid(2876e613c8262a04a959f323be28c954) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/docks/bollard_iron.glb using Guid(2876e613c8262a04a959f323be28c954) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4f878013e7d8a80701fb026d46022b4d') in 0.006877 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000013 seconds.
-  path: Assets/Objects/Water/IgniteCoders/Simple Water Shader/Resources/WaterReflection.cs
-  artifactKey: Guid(dfbe97460f8acd1488a82178305cdf59) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Water/IgniteCoders/Simple Water Shader/Resources/WaterReflection.cs using Guid(dfbe97460f8acd1488a82178305cdf59) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f9e2515083c06e121d647be9ce8eb34e') in 0.0149742 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  path: Assets/Objects/Water/IgniteCoders/Simple Water Shader/Prefabs/WaterReflectionCamera.prefab
+  artifactKey: Guid(838c0bef810bfe94d8e33947c3cba7c6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/Water/IgniteCoders/Simple Water Shader/Prefabs/WaterReflectionCamera.prefab using Guid(838c0bef810bfe94d8e33947c3cba7c6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bd70ea37f07fc3050eb8e827a2064291') in 0.0205347 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000015 seconds.
-  path: Assets/Objects/Fishing Rod/Albedo.png
-  artifactKey: Guid(a304aafa8f854754687ec4714e915c97) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Fishing Rod/Albedo.png using Guid(a304aafa8f854754687ec4714e915c97) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b99b07dc0cd535b2d2ed684523c5d042') in 0.0158865 seconds
+  path: Assets/Objects/Boats Cran _01/Boats Cran _01/2022-10-10_134343.jpg
+  artifactKey: Guid(c6d0da2c10ea51d4ca55e7269bc7cb24) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/2022-10-10_134343.jpg using Guid(c6d0da2c10ea51d4ca55e7269bc7cb24) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e4d0345f4854bbf9e21bf5cfb5ff9559') in 0.0096056 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Scripts/Fish Folder/Abyssal/Forager.asset
-  artifactKey: Guid(67edfdc5051fd9447b6104d5cbf72a37) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/Fish Folder/Abyssal/Forager.asset using Guid(67edfdc5051fd9447b6104d5cbf72a37) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd15817cd7d713902b58d7fbd9aca520b') in 0.0163748 seconds
+  Time since last request: 0.000020 seconds.
+  path: Assets/Shaders/LitShaderGraph.shadergraph
+  artifactKey: Guid(b5aa752949e3fa848a1237a1d463a204) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Shaders/LitShaderGraph.shadergraph using Guid(b5aa752949e3fa848a1237a1d463a204) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6ca86b09b772ed31be7bb45aa7f8b294') in 0.0134151 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Objects/low-poly-pirate-ship-bell.zip
+  artifactKey: Guid(4d09a98cb4b94bb4bb16836f01052b65) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/low-poly-pirate-ship-bell.zip using Guid(4d09a98cb4b94bb4bb16836f01052b65) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1960b99441b1a14cd78b65e25ac19655') in 0.0038189 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
-Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Assets/Misc/Settings/UniversalRenderPipelineGlobalSettings.asset
-  artifactKey: Guid(18dc0cd2c080841dea60987a38ce93fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Misc/Settings/UniversalRenderPipelineGlobalSettings.asset using Guid(18dc0cd2c080841dea60987a38ce93fa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'af39b16ad27ce02fe4951ce4325d79d7') in 0.0748584 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+Received Prepare
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\csullca000\Documents\GitHub\Chirstopher_SullcapumaFall2026Final\Chirstopher_SullcapumaFall2026Final_ UNITY\Library\PackageCache\com.unity.visualscripting@191c0d7e3b69\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <1eb9db207454431c84a47bcd81e79c37>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <1eb9db207454431c84a47bcd81e79c37>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <b95741d8534d46b7b21ea8475977e676>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <b95741d8534d46b7b21ea8475977e676>:0 
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Objects/Fishing Rod/Materials/Albedo 2.mat
-  artifactKey: Guid(3b18d7f5c7b39384dadd212470d74dc9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Fishing Rod/Materials/Albedo 2.mat using Guid(3b18d7f5c7b39384dadd212470d74dc9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0a8c599f401517afac38500db8130666') in 0.0358063 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+- Loaded All Assemblies, in  0.498 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 0.67 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.566 seconds
+Domain Reload Profiling: 1063ms
+	BeginReloadAssembly (170ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (38ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (275ms)
+		LoadAssemblies (187ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (156ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (140ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (567ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (442ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (135ms)
+			ProcessInitializeOnLoadAttributes (226ms)
+			ProcessInitializeOnLoadMethodAttributes (68ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (15ms)
+Refreshing native plugins compatible for Editor in 0.71 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 18 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (4.2 MB). Loaded Objects now: 7877.
+Memory consumption went from 170.6 MB to 166.4 MB.
+Total: 6.170100 ms (FindLiveObjects: 0.406100 ms CreateObjectMapping: 0.237000 ms MarkObjects: 4.253700 ms  DeleteObjects: 1.272500 ms)
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Shaders/Material.mat
-  artifactKey: Guid(863c1003d39f35844845106f3798ac63) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Shaders/Material.mat using Guid(863c1003d39f35844845106f3798ac63) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '360961b8164e24f6bbff5cf771022fd9') in 0.0481806 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000050 seconds.
-  path: Assets/Misc/Settings/PC_RPAsset.asset
-  artifactKey: Guid(4b83569d67af61e458304325a23e5dfd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Misc/Settings/PC_RPAsset.asset using Guid(4b83569d67af61e458304325a23e5dfd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7ffbbcda7be95e8c1447b3bf3de913a5') in 0.0520182 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
+Prepare: number of updated asset objects reloaded= 0
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
 AssetImportWorker is now disconnected from the server
 Process exiting

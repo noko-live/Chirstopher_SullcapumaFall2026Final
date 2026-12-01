@@ -2,13 +2,13 @@ using UnityEngine;
 
 public class FishTrapScript : MonoBehaviour, IInteractable
 {
-    PlayerHandling_Script playerHandling;
+    PlayerCarry_Script _PlayerCarry_Script;
     FishingGameScript _FishingGameScript;
     FishSpawn_Script _FishSpawnScript;
 
     void Start()
     {
-        playerHandling = PlayerHandling_Script.Instance;
+        _PlayerCarry_Script = PlayerCarry_Script.Instance;
         _FishingGameScript = FishingGameScript.Instance;
         _FishSpawnScript = FishSpawn_Script.Instance;
     }
@@ -17,8 +17,11 @@ public class FishTrapScript : MonoBehaviour, IInteractable
     {
         if (!_FishSpawnScript.Check_IfFishOnTable())
         {
-            _FishSpawnScript.SpawnFish(_FishingGameScript.GetCurrentCatch());
-            _FishingGameScript.ClearCurrentCatch();
+            if (_FishingGameScript.GetCurrentCatch() != null)
+            {
+                _FishSpawnScript.SpawnFish(_FishingGameScript.GetCurrentCatch());
+                _FishingGameScript.ClearCurrentCatch();
+            }
         }
     }
 

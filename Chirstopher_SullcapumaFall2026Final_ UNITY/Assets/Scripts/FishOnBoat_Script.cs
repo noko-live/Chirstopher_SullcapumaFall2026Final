@@ -2,16 +2,18 @@ using UnityEngine;
 
 public class FishOnBoat_Script : MonoBehaviour, IInteractable
 {
-    PlayerHandling_Script _PlayerHandling_Script;
+    PlayerInteract_Script _PlayerInteract_Script;
+    PlayerCarry_Script _PlayerCarry_Script;
 
 
     void Start()
     {
-        _PlayerHandling_Script = PlayerHandling_Script.Instance;
+        _PlayerCarry_Script = PlayerCarry_Script.Instance;
+        _PlayerInteract_Script = PlayerInteract_Script.Instance;
     }
 
     public void InteractLogic()
     {
-        _PlayerHandling_Script.CarryObject(gameObject);
+        _PlayerCarry_Script.CarryObject(gameObject);
     }
 }

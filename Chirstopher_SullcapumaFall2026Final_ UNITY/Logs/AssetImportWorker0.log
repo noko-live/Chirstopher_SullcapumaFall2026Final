@@ -1,35 +1,37 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Chris" at "2026-11-30T17:16:04.8882391Z"
 Built from '6000.3/respin/6000.3.5f1-a1ec4b2f2d19' branch; Version is '6000.3.5f2 (3fa8bc678cb0) revision 4171964'; Using compiler version '194234433'; Build Type 'Release'
-OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'en' Physical Memory: 49077 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-csullca000" at "2026-12-01T20:37:40.8006347Z"
+OS: 'Windows 11  (10.0.26100) Enterprise' Language: 'en' Physical Memory: 32485 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-11-30T17:16:04Z
+Date: 2026-12-01T20:37:40Z
 
 COMMAND LINE ARGUMENTS:
-D:\6000.3.5f2\Editor\Unity.exe
+C:\Program Files\Unity\Hub\Editor\6000.3.5f2\Editor\Unity.exe
 -adb2
 -batchMode
 -noUpm
 -name
 AssetImportWorker0
 -projectPath
-D:/Users/Chris/Downloads/Unity Stuff/EldrichSimDDG3/Chirstopher_SullcapumaFall2026Final_ UNITY
+C:/Users/csullca000/Documents/GitHub/Chirstopher_SullcapumaFall2026Final/Chirstopher_SullcapumaFall2026Final_ UNITY
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-56862
+56201
+-licensingIpc
+LicenseClient-csullca000
 -job-worker-count
-7
+15
 -background-job-worker-count
 8
 -gc-helper-count
 1
 -name
 AssetImport
-Successfully changed project path to: D:/Users/Chris/Downloads/Unity Stuff/EldrichSimDDG3/Chirstopher_SullcapumaFall2026Final_ UNITY
-D:/Users/Chris/Downloads/Unity Stuff/EldrichSimDDG3/Chirstopher_SullcapumaFall2026Final_ UNITY
+Successfully changed project path to: C:/Users/csullca000/Documents/GitHub/Chirstopher_SullcapumaFall2026Final/Chirstopher_SullcapumaFall2026Final_ UNITY
+C:/Users/csullca000/Documents/GitHub/Chirstopher_SullcapumaFall2026Final/Chirstopher_SullcapumaFall2026Final_ UNITY
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
     "memorysetup-temp-allocator-size-audio-worker=65536"
@@ -65,17 +67,14 @@ D:/Users/Chris/Downloads/Unity Stuff/EldrichSimDDG3/Chirstopher_SullcapumaFall20
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [10280]  Target information:
+Player connection [11024]  Target information:
 
-Player connection [10280]  * "[IP] 192.168.1.24 [Port] 0 [Flags] 2 [Guid] 3292942252 [EditorId] 3292942252 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-05384SC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [11024]  * "[IP] 134.74.50.72 [Port] 0 [Flags] 2 [Guid] 2597949711 [EditorId] 2597949711 [Version] 1048832 [Id] WindowsEditor(7,GAME59299J220B) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [10280] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [10280] Host joined alternative multi-casting on [225.0.0.222:34997]...
-JobSystem: Creating JobQueue using job-worker-count value 7
+Player connection [11024] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [11024] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 15
 Input System module state changed to: Initialized.
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 18968, path: "D:/Downloads/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
-[Licensing::Module] LicensingClient has failed validation; ignoring
-[Licensing::Client] Error: Unexpected message Type: ApiErrorResponse, expected: HandshakeResponse
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
 Library Redirect Path: Library/
@@ -85,62 +84,71 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 96.27 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 1.56 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.5f2 (3fa8bc678cb0)
-[Subsystems] Discovering subsystems at path D:/6000.3.5f2/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path D:/Users/Chris/Downloads/Unity Stuff/EldrichSimDDG3/Chirstopher_SullcapumaFall2026Final_ UNITY/Assets
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/csullca000/Documents/GitHub/Chirstopher_SullcapumaFall2026Final/Chirstopher_SullcapumaFall2026Final_ UNITY/Assets
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
 Direct3D:
     Version:  Direct3D 11.0 [level 11.1]
-    Renderer: NVIDIA GeForce RTX 3070 (ID=0x2488)
+    Renderer: NVIDIA GeForce RTX 4080 SUPER (ID=0x2702)
     Vendor:   NVIDIA
-    VRAM:     8017 MB
-    Driver:   32.0.16.1062
+    VRAM:     16045 MB
+    Driver:   32.0.16.1060
 Initialize mono
-Mono path[0] = 'D:/6000.3.5f2/Editor/Data/Managed'
-Mono path[1] = 'D:/6000.3.5f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
-Mono config path = 'D:/6000.3.5f2/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56576
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56608
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
-Register platform support module: D:/6000.3.5f2/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
-Register platform support module: D:/6000.3.5f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.009026 seconds.
-- Loaded All Assemblies, in  1.408 seconds
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003915 seconds.
+- Loaded All Assemblies, in  0.403 seconds
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              1abc3a9e0e60484ca2fd510f1456c92f
+  Correlation Id:          6cba8ef6e316bbbb6597579d83c5951d
+  External correlation Id: 2234813872079639779
+  Machine Id:              tF3vA4qevV8tkaBA+w8Cec3+mYk=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-csullca000" (connect: 0.00s, validation: 0.00s, handshake: 1.37s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-csullca000-notifications" at "2026-12-01T20:37:42.168658Z"
+[Licensing::Module] Licensing Background thread has ended after 1.37s
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.908 seconds
-Domain Reload Profiling: 2302ms
-	BeginReloadAssembly (382ms)
+- Finished resetting the current domain, in  0.433 seconds
+Domain Reload Profiling: 834ms
+	BeginReloadAssembly (120ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (81ms)
-	RebuildNativeTypeToScriptingClass (20ms)
-	initialDomainReloadingComplete (101ms)
-	LoadAllAssembliesAndSetupDomain (809ms)
-		LoadAssemblies (357ms)
+		CreateAndSetChildDomain (0ms)
+	RebuildCommonClasses (35ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (52ms)
+	LoadAllAssembliesAndSetupDomain (181ms)
+		LoadAssemblies (117ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (804ms)
-			TypeCache.Refresh (802ms)
-				TypeCache.ScanAssembly (594ms)
+		AnalyzeDomain (177ms)
+			TypeCache.Refresh (175ms)
+				TypeCache.ScanAssembly (160ms)
 			BuildScriptInfoCaches (0ms)
-			ResolveRequiredComponents (1ms)
-	FinalizeReload (909ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (434ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (832ms)
+		SetupLoadedEditorAssemblies (383ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (104ms)
-			SetLoadedEditorAssemblies (8ms)
-			BeforeProcessingInitializeOnLoad (214ms)
-			ProcessInitializeOnLoadAttributes (337ms)
-			ProcessInitializeOnLoadMethodAttributes (169ms)
+			InitializePlatformSupportModulesInManaged (55ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (92ms)
+			ProcessInitializeOnLoadAttributes (150ms)
+			ProcessInitializeOnLoadMethodAttributes (79ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -152,32 +160,27 @@ Import Worker Mode flag is 0x00
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 Begin MonoManager ReloadAssembly
-[Licensing::Module] Licensing is not yet initialized.
-[Licensing::Client] Error: Timed-out after 30.00s, waiting for HandshakeResponse
-[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Chris"
-[Licensing::IpcConnector] LicenseClient-Chris channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Chris-6000.3.5" at "2026-11-30T17:16:35.010009Z"
-[Licensing::Client] Handshaking with LicensingClient:
-  Version:                 1.17.4+4293ba1
-  Session Id:              77ccf8e166c64ff5a2e813b675a7a803
-  Correlation Id:          dc25fa49f34613cfa724f094a9cc168d
-  External correlation Id: 463464144625893339
-  Machine Id:              AUlKF2kYOlGp3q33saK6Ja1WNaI=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Chris-6000.3.5" (connect: 0.01s, validation: 0.01s, handshake: 5.08s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Chris-6000.3.5-notifications" at "2026-11-30T17:16:40.1006645Z"
-[Licensing::Module] Licensing Background thread has ended after 35.21s
-[Licensing::Module] Licensing is initialized (took 30.52s).
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
-  Id: F4-TYVW-5KQE-M2T7-AKNH-XXXX
+  Id: 2474229745766-UnityPersXXXX
   Product: Unity Personal
-  Type: ULF
+  Type: Assigned
   Expiration: Unlimited
-- Loaded All Assemblies, in 31.953 seconds
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\csullca000\Documents\GitHub\Chirstopher_SullcapumaFall2026Final\Chirstopher_SullcapumaFall2026Final_ UNITY\Library\PackageCache\com.unity.visualscripting@191c0d7e3b69\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <1eb9db207454431c84a47bcd81e79c37>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <1eb9db207454431c84a47bcd81e79c37>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <b95741d8534d46b7b21ea8475977e676>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <b95741d8534d46b7b21ea8475977e676>:0 
+
+- Loaded All Assemblies, in  0.733 seconds
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.32 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 0.64 ms, found 3 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
@@ -193,993 +196,434 @@ Package Manager log level set to [2]
 [MODES] Loading mode Default (0) for mode-current-id-EldritchSimGame7
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.191 seconds
-Domain Reload Profiling: 33110ms
-	BeginReloadAssembly (30892ms)
+- Finished resetting the current domain, in  0.784 seconds
+Domain Reload Profiling: 1504ms
+	BeginReloadAssembly (163ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (8ms)
+		DisableScriptedObjects (7ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (46ms)
-	RebuildCommonClasses (46ms)
-	RebuildNativeTypeToScriptingClass (16ms)
-	initialDomainReloadingComplete (77ms)
-	LoadAllAssembliesAndSetupDomain (888ms)
-		LoadAssemblies (792ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (39ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (43ms)
+	LoadAllAssembliesAndSetupDomain (462ms)
+		LoadAssemblies (243ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (341ms)
-			TypeCache.Refresh (219ms)
-				TypeCache.ScanAssembly (193ms)
-			BuildScriptInfoCaches (107ms)
-			ResolveRequiredComponents (11ms)
-	FinalizeReload (1191ms)
+		AnalyzeDomain (299ms)
+			TypeCache.Refresh (185ms)
+				TypeCache.ScanAssembly (170ms)
+			BuildScriptInfoCaches (102ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (785ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (950ms)
+		SetupLoadedEditorAssemblies (589ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			SetLoadedEditorAssemblies (4ms)
-			BeforeProcessingInitializeOnLoad (348ms)
-			ProcessInitializeOnLoadAttributes (443ms)
-			ProcessInitializeOnLoadMethodAttributes (129ms)
-			AfterProcessingInitializeOnLoad (23ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (128ms)
+			ProcessInitializeOnLoadAttributes (356ms)
+			ProcessInitializeOnLoadMethodAttributes (90ms)
+			AfterProcessingInitializeOnLoad (7ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Refreshing native plugins compatible for Editor in 2.58 ms, found 3 plugins.
+		AwakeInstancesAfterBackupRestoration (13ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 1.04 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 18 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6978 unused Assets / (4.4 MB). Loaded Objects now: 7798.
-Memory consumption went from 150.0 MB to 145.6 MB.
-Total: 15.690000 ms (FindLiveObjects: 1.362300 ms CreateObjectMapping: 1.223800 ms MarkObjects: 9.421800 ms  DeleteObjects: 3.681400 ms)
+Unloading 7041 unused Assets / (3.6 MB). Loaded Objects now: 7861.
+Memory consumption went from 159.3 MB to 155.7 MB.
+Total: 8.750500 ms (FindLiveObjects: 1.083700 ms CreateObjectMapping: 0.592900 ms MarkObjects: 5.483400 ms  DeleteObjects: 1.589300 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 3412.464603 seconds.
-  path: Assets/Misc/Settings/DefaultVolumeProfile.asset
-  artifactKey: Guid(ab09877e2e707104187f6f83e2f62510) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Misc/Settings/DefaultVolumeProfile.asset using Guid(ab09877e2e707104187f6f83e2f62510) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '512d22020a096a294f8961ed296b2e5f') in 0.0994922 seconds
+  Time since last request: 1291802.692819 seconds.
+  path: Assets/Scripts/FishTrapScript.cs
+  artifactKey: Guid(a31816f7f2bbab045b8626008ce97301) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/FishTrapScript.cs using Guid(a31816f7f2bbab045b8626008ce97301) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bab317409b0d0fac0f22fd9e86ef2738') in 0.0788391 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Objects/Water/IgniteCoders/Simple Water Shader/Resources/Water_mat_01.mat
-  artifactKey: Guid(141d9d6ca43b6c843965491604c6deff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Water/IgniteCoders/Simple Water Shader/Resources/Water_mat_01.mat using Guid(141d9d6ca43b6c843965491604c6deff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0c6742443081075aee5efc3c889b7f61') in 0.0505339 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+  Time since last request: 0.000016 seconds.
+  path: Assets/Scripts/OutlineScript.cs
+  artifactKey: Guid(870e7b4f852569e4abdb68daba9bfacd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/OutlineScript.cs using Guid(870e7b4f852569e4abdb68daba9bfacd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '32372d00c38ae7241219cf7a84d35950') in 0.0049627 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Josh-WaterBouancy/Water.mat
-  artifactKey: Guid(491a75b753e5c7248b191db21e6cd592) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Josh-WaterBouancy/Water.mat using Guid(491a75b753e5c7248b191db21e6cd592) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '521281b4daaa52c1784d7824c55fd7d7') in 0.0215529 seconds
+  Time since last request: 0.000022 seconds.
+  path: Assets/Misc/Josh-WaterBouancy/Water.prefab
+  artifactKey: Guid(b83ced731e2b3324fb2537a830560554) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Misc/Josh-WaterBouancy/Water.prefab using Guid(b83ced731e2b3324fb2537a830560554) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a77ea7b93509916a958ff655412021a2') in 0.0500555 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Misc/TutorialInfo/Icons/Help_Icon.png
+  artifactKey: Guid(34f556d724b1bbf4097ca6220db2c581) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Misc/TutorialInfo/Icons/Help_Icon.png using Guid(34f556d724b1bbf4097ca6220db2c581) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a8bd02c774c3ec3ee29e81f436905d98') in 0.0392518 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000020 seconds.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Misc/Josh-WaterBouancy/Water.mat
+  artifactKey: Guid(491a75b753e5c7248b191db21e6cd592) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Misc/Josh-WaterBouancy/Water.mat using Guid(491a75b753e5c7248b191db21e6cd592) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f3212690c70537adac3fda0167f3d61a') in 0.0180854 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/README.txt
+  artifactKey: Guid(c333545c818333e4f8f7c72317ec182f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/README.txt using Guid(c333545c818333e4f8f7c72317ec182f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2104743e04e9183cfcf29b2b5d30fa80') in 0.0041647 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Misc/Josh-WaterBouancy/Buoyant Object.cs
+  artifactKey: Guid(a51e3c2917998ce4e88453706e39dd8b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Misc/Josh-WaterBouancy/Buoyant Object.cs using Guid(a51e3c2917998ce4e88453706e39dd8b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1b9fd1af5821a70f063de53fdb146ec4') in 0.0034016 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
   path: Assets/Shaders/s_Outline.shadergraph
   artifactKey: Guid(152f3730f42f7eb4aa262198b68bd667) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Shaders/s_Outline.shadergraph using Guid(152f3730f42f7eb4aa262198b68bd667) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6a05fdb68ce66058db1aab122da24619') in 0.0434075 seconds
+Start importing Assets/Shaders/s_Outline.shadergraph using Guid(152f3730f42f7eb4aa262198b68bd667) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a1a25d0b030bb0abbc1a03faf6ab9781') in 0.0256176 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Scripts/PlayerMove_Script.cs
-  artifactKey: Guid(e07829976d4fbb14a9e9b455b9fdc129) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/PlayerMove_Script.cs using Guid(e07829976d4fbb14a9e9b455b9fdc129) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fa079b78cbe4d5dea19736238b8a74c3') in 0.0143178 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Objects/PolyPackBoats.png
-  artifactKey: Guid(c27f6f4c43ee1fe498313843b6e548ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PolyPackBoats.png using Guid(c27f6f4c43ee1fe498313843b6e548ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '879c7596e8583c180c6ecc9df7137c38') in 0.0640292 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Objects/wooden-boat.zip
-  artifactKey: Guid(48dabeb822481084eadc8af1b75c266a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/wooden-boat.zip using Guid(48dabeb822481084eadc8af1b75c266a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '19af3b78f29c758fade16bf624bbc6f8') in 0.0096147 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
   Time since last request: 0.000020 seconds.
-  path: Assets/Scenes/Wood_BoatV1.fbx
-  artifactKey: Guid(a2976c51673b6e842b3d7f7236b6b089) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scenes/Wood_BoatV1.fbx using Guid(a2976c51673b6e842b3d7f7236b6b089) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7de1f52af686ac03e0204c764c00ceef') in 2.4889099 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
-
-========================================================================
-Received Import Request.
-  Time since last request: 4511.963395 seconds.
-  path: Assets/Objects/FishingRod.fbx
-  artifactKey: Guid(aa28be6c41e00cf4a86e931756168124) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/FishingRod.fbx using Guid(aa28be6c41e00cf4a86e931756168124) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eb274ee4615488106ff13b3a8631bb90') in 1.4180068 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 43
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Assets/Objects/PolyPackBoats.png
-  artifactKey: Guid(c27f6f4c43ee1fe498313843b6e548ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/PolyPackBoats.png using Guid(c27f6f4c43ee1fe498313843b6e548ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'edf1d8d84c03a216a1cd7e2a10c85f75') in 0.0158681 seconds
+  path: Packages/com.unity.shadergraph/Editor/Resources/UXML/Blackboard/SGBlackboard.uxml
+  artifactKey: Guid(4ee4ce39889d8db4d8c49aa84772cd12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.shadergraph/Editor/Resources/UXML/Blackboard/SGBlackboard.uxml using Guid(4ee4ce39889d8db4d8c49aa84772cd12) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1dff3a26e6b8a03c551dd836442b116b') in 0.0595524 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
 
 ========================================================================
 Received Import Request.
-  Time since last request: 2.514397 seconds.
-  path: Assets/Objects/Boats Cran _01.zip
-  artifactKey: Guid(bb243bc750473c04aa9c2ea807ec96d4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Boats Cran _01.zip using Guid(bb243bc750473c04aa9c2ea807ec96d4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8bc9999c1d70e427585d76720c4267d8') in 0.0093823 seconds
+  Time since last request: 0.000026 seconds.
+  path: Assets/Objects/low-poly-pirate-ship-bell/source/Piratebell.fbx
+  artifactKey: Guid(1475534ef76830945afec0e7de4eab83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/low-poly-pirate-ship-bell/source/Piratebell.fbx using Guid(1475534ef76830945afec0e7de4eab83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4f7d01c298e91baaeb1ba0fbbc433ecf') in 0.0295485 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Scripts/InteractableScript.cs
+  artifactKey: Guid(bc84abaf1b7dca04581ad1aa646f95ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/InteractableScript.cs using Guid(bc84abaf1b7dca04581ad1aa646f95ec) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1ef21e4fa6a025d05fab24eab32cf69e') in 0.0039232 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Scripts/Bucket_Script.cs
+  artifactKey: Guid(ce911df5db7a1044395e9d317ae8e179) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Bucket_Script.cs using Guid(ce911df5db7a1044395e9d317ae8e179) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '85ada3a45d389715189daa671ab4a5f9') in 0.0033956 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/project.godot
+  artifactKey: Guid(dfe41209702188f4aa51d13174675c36) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/project.godot using Guid(dfe41209702188f4aa51d13174675c36) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a52133753295e3e12e1eaa9e585f38fd') in 0.0049582 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 2.883035 seconds.
-  path: Assets/Objects/Boats Cran _01.zip
-  artifactKey: Guid(bb243bc750473c04aa9c2ea807ec96d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Boats Cran _01.zip using Guid(bb243bc750473c04aa9c2ea807ec96d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5d78d042af05ab2b3e8ba351f4b6a012') in 0.0010907 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 11.252114 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/2023-04-05_084947.jpg
-  artifactKey: Guid(3780fe648d4a0824ca95b352219ef282) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/2023-04-05_084947.jpg using Guid(3780fe648d4a0824ca95b352219ef282) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b69072a721470d1d75ee5358ed5f9823') in 0.0127207 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/Boats Cran_01.obj
-  artifactKey: Guid(258bdec2380583746aead631a7c0a390) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/Boats Cran_01.obj using Guid(258bdec2380583746aead631a7c0a390) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b80de91c7b3e84e61f20100dc5a3fca6') in 0.0693285 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 27
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000042 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/1-141121231547.jpg
-  artifactKey: Guid(ca640b48a56010b479870cd115475891) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/1-141121231547.jpg using Guid(ca640b48a56010b479870cd115475891) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a51cb29cb08b55139505a5adb9790006') in 0.0162446 seconds
+  Time since last request: 0.000017 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/icon.png
+  artifactKey: Guid(cf3f1d666a3c2d14a90f1e60d00506b9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/icon.png using Guid(cf3f1d666a3c2d14a90f1e60d00506b9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '32c345afdc822368542a98895b989108') in 0.0108464 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000030 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/2023-04-05_084922.jpg
-  artifactKey: Guid(c924159522cbdc444b9aa283ee70934d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/2023-04-05_084922.jpg using Guid(c924159522cbdc444b9aa283ee70934d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5e5fc12b1db00f630fcc398b1bc0b356') in 0.0164456 seconds
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/index.png
+  artifactKey: Guid(db8ab1652a8cb1142bf577a65831e9dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/index.png using Guid(db8ab1652a8cb1142bf577a65831e9dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3aef696ce64d2152a1cf5f0d5b12b2db') in 0.0113107 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Objects/Boats Cran _01
-  artifactKey: Guid(c280afe1b14a20c4d934d5b3604e8220) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Boats Cran _01 using Guid(c280afe1b14a20c4d934d5b3604e8220) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c546fe32bc089d9563408631e076ba84') in 0.010127 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/2023-03-26_230751.jpg
-  artifactKey: Guid(2abe8a20f6b53ea489b55c84ebf47b7c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/2023-03-26_230751.jpg using Guid(2abe8a20f6b53ea489b55c84ebf47b7c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '64c8946ac57508282dec1ddcdf2bbe7b') in 0.0134677 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/2022-10-12_195536.jpg
-  artifactKey: Guid(dc9e7bf90fcdce04fab42058e98059a5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/2022-10-12_195536.jpg using Guid(dc9e7bf90fcdce04fab42058e98059a5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '590441927c63ada01f150777f9acc5e1') in 0.0166149 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 7.854984 seconds.
-  path: Assets/Objects/Boats Cran _01
-  artifactKey: Guid(c280afe1b14a20c4d934d5b3604e8220) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Boats Cran _01 using Guid(c280afe1b14a20c4d934d5b3604e8220) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cdc6a6f17b929a0da2304dfbe9c0d467') in 0.0005895 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.416989 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01
-  artifactKey: Guid(9a352e278d71ed44eb5b15330b935f88) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01 using Guid(9a352e278d71ed44eb5b15330b935f88) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '82d662a922e3cc26aba6b1057de8aac0') in 0.0006653 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.014530 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/1-141121231547.jpg
-  artifactKey: Guid(ca640b48a56010b479870cd115475891) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/1-141121231547.jpg using Guid(ca640b48a56010b479870cd115475891) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f1172d76497ebfc30cccff494576941b') in 0.0137655 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/2022-10-12_195536.jpg
-  artifactKey: Guid(dc9e7bf90fcdce04fab42058e98059a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/2022-10-12_195536.jpg using Guid(dc9e7bf90fcdce04fab42058e98059a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1abf55716354596e04fcb4ca08388d39') in 0.0112986 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000017 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/Blacktop_New.png
-  artifactKey: Guid(320076d332c35504fa612339d8e06739) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/Blacktop_New.png using Guid(320076d332c35504fa612339d8e06739) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'db25803d1c1c19e8ee0a5febdd02800e') in 0.0275001 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/2023-04-05_084922.jpg
-  artifactKey: Guid(c924159522cbdc444b9aa283ee70934d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/2023-04-05_084922.jpg using Guid(c924159522cbdc444b9aa283ee70934d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cdfda56b6daf974bdaa25463714c1b22') in 0.0122493 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/Boats Cran_01.dae
-  artifactKey: Guid(60d06ea74d7e5ba41989bb5c0dd9a5cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/Boats Cran_01.dae using Guid(60d06ea74d7e5ba41989bb5c0dd9a5cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '96d59252c7898d078e15fd9cd84bc288') in 0.2308651 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 165
-
-========================================================================
-Received Import Request.
-  Time since last request: 268.657511 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/Materials
-  artifactKey: Guid(b71ed17f7dc5f1d45b95b6e8c07d0413) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/Materials using Guid(b71ed17f7dc5f1d45b95b6e8c07d0413) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e2c82a9385a06df206d28e050cf55f5e') in 0.0088731 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 17.695939 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/Materials/2023-04-05_084922.mat
-  artifactKey: Guid(c3923417ec5c11843b6852cf81309885) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/Materials/2023-04-05_084922.mat using Guid(c3923417ec5c11843b6852cf81309885) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7e0475613171916b863a2167a901ac66') in 0.0234178 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Objects/Fishing Rod/Materials/Albedo.mat
-  artifactKey: Guid(20407e945148b45468be86271d4918f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Fishing Rod/Materials/Albedo.mat using Guid(20407e945148b45468be86271d4918f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6a60af7dd54ab3465c7ed52d32312fb6') in 0.01649 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000035 seconds.
-  path: Assets/Objects/Water/IgniteCoders/Simple Water Shader/Resources/Water_mat_01.mat
-  artifactKey: Guid(141d9d6ca43b6c843965491604c6deff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Water/IgniteCoders/Simple Water Shader/Resources/Water_mat_01.mat using Guid(141d9d6ca43b6c843965491604c6deff) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cc72c09a71fb3aa0d5023c4d27722b48') in 2.7320168 seconds
+  path: Assets/Objects/Paddle.fbx
+  artifactKey: Guid(c698750729b7e7b48b5188880d828135) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/Paddle.fbx using Guid(c698750729b7e7b48b5188880d828135) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c2fb8b9ad9a0511aba71318c39315337') in 0.0120146 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000035 seconds.
-  path: Assets/Objects/wooden-boat/Boat_NoOar.fbx
-  artifactKey: Guid(b68d015fa099fdd40a2878550b3f5a21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/wooden-boat/Boat_NoOar.fbx using Guid(b68d015fa099fdd40a2878550b3f5a21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '675b6e262df0f88df090b8acbd68a7a0') in 0.0246561 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 18
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Shaders/Material.mat
-  artifactKey: Guid(863c1003d39f35844845106f3798ac63) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Shaders/Material.mat using Guid(863c1003d39f35844845106f3798ac63) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b67af87d79aba276426585edb2038a7e') in 0.0224919 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000025 seconds.
-  path: Assets/Shaders/m_Outline.mat
-  artifactKey: Guid(880b05d82ef1e794aa95f14c1f08881d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Shaders/m_Outline.mat using Guid(880b05d82ef1e794aa95f14c1f08881d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ae4ccd875faf806fc5c15066964fea38') in 0.4844233 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Objects/Fishing Rod/Materials/Albedo 3.mat
-  artifactKey: Guid(3232c1cdd95f2754d9bb519a3206880e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Fishing Rod/Materials/Albedo 3.mat using Guid(3232c1cdd95f2754d9bb519a3206880e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b9015000f8b522671e82f24838af0f6e') in 0.0167957 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Josh-WaterBouancy/Water.mat
-  artifactKey: Guid(491a75b753e5c7248b191db21e6cd592) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Josh-WaterBouancy/Water.mat using Guid(491a75b753e5c7248b191db21e6cd592) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bf4c5f802035628ab38d35161cecbddf') in 1.6872711 seconds
+  Time since last request: 0.000017 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/LICENSE.txt
+  artifactKey: Guid(32c4ec81d839f784f965bc73577073ac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/LICENSE.txt using Guid(32c4ec81d839f784f965bc73577073ac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd899fa0dae1b8472ba275caed0965f25') in 0.0040678 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 15.689515 seconds.
-  path: Assets/Objects/Water/IgniteCoders/Simple Water Shader/Resources/Water_mat_02.mat
-  artifactKey: Guid(8759ec410a6774b4ea13ae32dc2b8d2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Water/IgniteCoders/Simple Water Shader/Resources/Water_mat_02.mat using Guid(8759ec410a6774b4ea13ae32dc2b8d2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e5caace5b0f24e31ee3113b60a11bfd9') in 0.0192206 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000022 seconds.
-  path: Assets/Objects/Water/IgniteCoders/Simple Water Shader/Resources/WaterShader.shadergraph
-  artifactKey: Guid(dd97de70edf8a4141bee758a2efe7ff8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Water/IgniteCoders/Simple Water Shader/Resources/WaterShader.shadergraph using Guid(dd97de70edf8a4141bee758a2efe7ff8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e6636f31acc45490fddd793e79d03c12') in 0.2209461 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+  path: Assets/Fish Folder/Meso/Dredger.asset
+  artifactKey: Guid(98814fcd1ef2db54cba43d63212533f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Fish Folder/Meso/Dredger.asset using Guid(98814fcd1ef2db54cba43d63212533f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5a76b7f4516415958f363b367b628044') in 0.0109622 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 4.872525 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/Boats Cran_01.dae
-  artifactKey: Guid(60d06ea74d7e5ba41989bb5c0dd9a5cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/Boats Cran_01.dae using Guid(60d06ea74d7e5ba41989bb5c0dd9a5cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f6b6896929e0a6549e1052d37cf5ffe7') in 0.3231819 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 173
+  Time since last request: 0.000017 seconds.
+  path: Assets/Misc/TutorialInfo/Scripts/Readme.cs
+  artifactKey: Guid(fcf7219bab7fe46a1ad266029b2fee19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Misc/TutorialInfo/Scripts/Readme.cs using Guid(fcf7219bab7fe46a1ad266029b2fee19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f80535d3c8c29c8a52c890171c4d02fe') in 0.0032626 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.549122 seconds.
-  path: Assets/Objects/Boats Cran _01/Boats Cran _01/Boats Cran_01.dae
-  artifactKey: Guid(60d06ea74d7e5ba41989bb5c0dd9a5cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/Boats Cran_01.dae using Guid(60d06ea74d7e5ba41989bb5c0dd9a5cd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2635fb55d51697e823d919adc5077fcd') in 0.0310133 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 147
-
-========================================================================
-Received Import Request.
-  Time since last request: 52.016986 seconds.
+  Time since last request: 0.000022 seconds.
   path: Assets/Objects/Boats Cran _01/Boats Cran _01/Materials/2023-04-05_084922.mat
   artifactKey: Guid(c3923417ec5c11843b6852cf81309885) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/Materials/2023-04-05_084922.mat using Guid(c3923417ec5c11843b6852cf81309885) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '87fb57c2977636dd9c00ba69e3ab447f') in 0.01146 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Prepare
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-- Loaded All Assemblies, in  0.986 seconds
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 1.46 ms, found 3 plugins.
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[MODES] ModeService[none].Initialize
-[MODES] ModeService[none].LoadModes
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.795 seconds
-Domain Reload Profiling: 1771ms
-	BeginReloadAssembly (268ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (20ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (55ms)
-	RebuildCommonClasses (34ms)
-	RebuildNativeTypeToScriptingClass (13ms)
-	initialDomainReloadingComplete (40ms)
-	LoadAllAssembliesAndSetupDomain (620ms)
-		LoadAssemblies (514ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (228ms)
-			TypeCache.Refresh (7ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (207ms)
-			ResolveRequiredComponents (11ms)
-	FinalizeReload (796ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (636ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			SetLoadedEditorAssemblies (5ms)
-			BeforeProcessingInitializeOnLoad (178ms)
-			ProcessInitializeOnLoadAttributes (339ms)
-			ProcessInitializeOnLoadMethodAttributes (96ms)
-			AfterProcessingInitializeOnLoad (15ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (15ms)
-Refreshing native plugins compatible for Editor in 1.66 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 20 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6976 unused Assets / (4.3 MB). Loaded Objects now: 7886.
-Memory consumption went from 165.1 MB to 160.7 MB.
-Total: 10.453500 ms (FindLiveObjects: 0.832900 ms CreateObjectMapping: 0.799000 ms MarkObjects: 6.084600 ms  DeleteObjects: 2.736400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-- Loaded All Assemblies, in  0.975 seconds
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 1.52 ms, found 3 plugins.
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[MODES] ModeService[none].Initialize
-[MODES] ModeService[none].LoadModes
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.781 seconds
-Domain Reload Profiling: 1743ms
-	BeginReloadAssembly (246ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (6ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (47ms)
-	RebuildCommonClasses (34ms)
-	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (42ms)
-	LoadAllAssembliesAndSetupDomain (627ms)
-		LoadAssemblies (529ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (220ms)
-			TypeCache.Refresh (7ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (198ms)
-			ResolveRequiredComponents (11ms)
-	FinalizeReload (781ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (634ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (2ms)
-			SetLoadedEditorAssemblies (3ms)
-			BeforeProcessingInitializeOnLoad (176ms)
-			ProcessInitializeOnLoadAttributes (333ms)
-			ProcessInitializeOnLoadMethodAttributes (103ms)
-			AfterProcessingInitializeOnLoad (16ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (14ms)
-Refreshing native plugins compatible for Editor in 1.85 ms, found 3 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 18 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6974 unused Assets / (4.2 MB). Loaded Objects now: 7889.
-Memory consumption went from 164.4 MB to 160.2 MB.
-Total: 11.380100 ms (FindLiveObjects: 1.380600 ms CreateObjectMapping: 0.926800 ms MarkObjects: 6.470100 ms  DeleteObjects: 2.601900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time since last request: 4017.370417 seconds.
-  path: Assets/Scenes/Game Scene.unity
-  artifactKey: Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scenes/Game Scene.unity using Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '78da6e629330082782c1b7337a8c88df') in 0.0777923 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 373.774059 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/boats
-  artifactKey: Guid(4861e66bba71d394c9d6dd6391d34c45) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/boats using Guid(4861e66bba71d394c9d6dd6391d34c45) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8164b9c1339324d790ea4ad6863d20cb') in 0.0104494 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/lobster_trap/lobster_trap.mtl
-  artifactKey: Guid(33c1960272c27ad43b00769adc1c985f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/lobster_trap/lobster_trap.mtl using Guid(33c1960272c27ad43b00769adc1c985f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ffeb04be0b8adfc644a3bd8980bce16e') in 0.0132223 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/station/diving_helmet/diving_helmet.mtl
-  artifactKey: Guid(812294de78f7b7649a69b3e8afb3708f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/station/diving_helmet/diving_helmet.mtl using Guid(812294de78f7b7649a69b3e8afb3708f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '619e9eb9398e095d8df6dffe1c7cc305') in 0.0094607 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/rope_coil
-  artifactKey: Guid(b4f89c3fb093bca47ae9f1ebd12305bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/rope_coil using Guid(b4f89c3fb093bca47ae9f1ebd12305bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd2039d6dfff96edf78dd4c67fd54948e') in 0.0089526 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/items
-  artifactKey: Guid(856fb2e8d7bc89e47bcbdcb16cc4cab6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/items using Guid(856fb2e8d7bc89e47bcbdcb16cc4cab6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3196193c3e411dedf0802ddd6bbc0da8') in 0.0086806 seconds
+Start importing Assets/Objects/Boats Cran _01/Boats Cran _01/Materials/2023-04-05_084922.mat using Guid(c3923417ec5c11843b6852cf81309885) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bb167f5a02b6ea3292eddaecaf917bb4') in 0.005674 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000013 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ
-  artifactKey: Guid(969c46cc67a6470418eb968e39dd47ac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ using Guid(969c46cc67a6470418eb968e39dd47ac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b0e93832117e99108e82cd25999e52b0') in 0.0083808 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+  path: Assets/Scripts/CameraPosScript.cs
+  artifactKey: Guid(32adf76dbc7068e4e8ed99c7513de207) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/CameraPosScript.cs using Guid(32adf76dbc7068e4e8ed99c7513de207) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ca0fc1339bb268a398087d6db584cfe6') in 0.0031244 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/project.godot
-  artifactKey: Guid(dfe41209702188f4aa51d13174675c36) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/project.godot using Guid(dfe41209702188f4aa51d13174675c36) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '011bfafc626b5a970a1dfc0e8a3909ed') in 0.0099717 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/lighthouse
-  artifactKey: Guid(6522648982b2a2e4d9d869044c179895) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/lighthouse using Guid(6522648982b2a2e4d9d869044c179895) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c8dbce4ff85cbf8b8f722abe9350c128') in 0.0093572 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models
-  artifactKey: Guid(e7103d19e6f57ea4eb2e38d287033102) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models using Guid(e7103d19e6f57ea4eb2e38d287033102) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6930b78e0849a1ae2dbd998ad9260a9f') in 0.0155541 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/items/flare_gun.glb
-  artifactKey: Guid(acc6bf215e1cc6b44ac312ed169e2275) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/items/flare_gun.glb using Guid(acc6bf215e1cc6b44ac312ed169e2275) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'da78d40680fc09c01825f4324246c6aa') in 0.0079963 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/station/diving_helmet/diving_helmet.png
-  artifactKey: Guid(251db2abd2d7c2e46829637cfff5f622) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/station/diving_helmet/diving_helmet.png using Guid(251db2abd2d7c2e46829637cfff5f622) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'efcce5935c762eb513442b747d67e3fb') in 0.0781757 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/abyss/barnacle_cluster/barnacle_cluster.mtl
-  artifactKey: Guid(06b8f47aaae1abf4ebf367ce3432ecfa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/abyss/barnacle_cluster/barnacle_cluster.mtl using Guid(06b8f47aaae1abf4ebf367ce3432ecfa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd920bfc3a618aedffccb0474533eea8e') in 0.0093631 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000039 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/window.png
-  artifactKey: Guid(d863399fdd37c784e9c869043be3a9b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/window.png using Guid(d863399fdd37c784e9c869043be3a9b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '74b73c0c73474dee1cfda5563ef28ca5') in 0.0194984 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/icon.png
-  artifactKey: Guid(cf3f1d666a3c2d14a90f1e60d00506b9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/icon.png using Guid(cf3f1d666a3c2d14a90f1e60d00506b9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a97b2fbd33474f016b175d7be48a6c05') in 0.0158091 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/lighthouse/storm_lantern/storm_lantern.mtl
-  artifactKey: Guid(6763d972695d4894fa9d4156e9631509) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/lighthouse/storm_lantern/storm_lantern.mtl using Guid(6763d972695d4894fa9d4156e9631509) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b59c5538afe0e712514b458c7ae36890') in 0.0103657 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/buoy_mooring
-  artifactKey: Guid(8dda82659d241fe43b52a2b05b40e066) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/buoy_mooring using Guid(8dda82659d241fe43b52a2b05b40e066) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '82431d6239a3e7c2a9e899ac54470787') in 0.0103636 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/fly_camera.gd
-  artifactKey: Guid(ae48f1775e7fc244c80a2a9680611adc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/fly_camera.gd using Guid(ae48f1775e7fc244c80a2a9680611adc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bb13af9baf1b917ef2f1b070c7b4ac52') in 0.0104947 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/docks/lobster_trap.glb
-  artifactKey: Guid(97515a8289b598440a899f4908a60c4d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/docks/lobster_trap.glb using Guid(97515a8289b598440a899f4908a60c4d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9586b2fdcbffa008a633ed42a7c0eea3') in 0.01062 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/piling.png
-  artifactKey: Guid(cc1fd9d101976604aa85431c289fdc7e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/piling.png using Guid(cc1fd9d101976604aa85431c289fdc7e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '79de39077aee56e9ab305c45856030c7') in 0.0162528 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/shaders/psx_lit_double_sided.gdshader
-  artifactKey: Guid(1b94c1bd6e7e9d1479a1f4e5eb486cf9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/shaders/psx_lit_double_sided.gdshader using Guid(1b94c1bd6e7e9d1479a1f4e5eb486cf9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '50fcd6fe082eadfa2ba38e203d863c46') in 0.0115252 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000037 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/docks/rope_coil.glb
-  artifactKey: Guid(6b120dc80ed4ee140a34f5c6c430238b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/docks/rope_coil.glb using Guid(6b120dc80ed4ee140a34f5c6c430238b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '283182ced3ab973ae7402f2fa8d38204') in 0.0112035 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler
-  artifactKey: Guid(fdf252669f0a2d946a0564d8207bb89c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler using Guid(fdf252669f0a2d946a0564d8207bb89c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '50df5202d3f3e7b1edda4ffc11cd60bd') in 0.0116468 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/sky.png
-  artifactKey: Guid(a10362fd751eccb4984c278156669c75) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/sky.png using Guid(a10362fd751eccb4984c278156669c75) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '463e381cbc86284f2e95edcb3f053c36') in 0.0165853 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog
-  artifactKey: Guid(912434b4140af1e4b9a6f25059ae0da8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog using Guid(912434b4140af1e4b9a6f25059ae0da8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '88433f5b08048c9a47c25c15e51cb7c9') in 0.011574 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/lighthouse/storm_lantern/storm_lantern.png
-  artifactKey: Guid(92858c0048db1f644a883b609fbe51c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/lighthouse/storm_lantern/storm_lantern.png using Guid(92858c0048db1f644a883b609fbe51c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd34299486fa25fd952d9982854cb4354') in 0.0254414 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/items/flare_gun/flare_gun.obj
-  artifactKey: Guid(4ae08dc11b0a572439b72b169eb5e050) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/items/flare_gun/flare_gun.obj using Guid(4ae08dc11b0a572439b72b169eb5e050) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c73dbca5915b8b28d6a9fe2566e26606') in 0.1175071 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/ceiling.png
-  artifactKey: Guid(f028087e1297b8448afd290966d73ad9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/ceiling.png using Guid(f028087e1297b8448afd290966d73ad9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e58dce7e232c86d644620682aa5d1268') in 0.0149879 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures
-  artifactKey: Guid(f50b046494dd3bd41af4be67433f4b4a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures using Guid(f50b046494dd3bd41af4be67433f4b4a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4841802ce1e906fb3cdd3ada63b1ea3d') in 0.0102708 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/items/flare_gun.glb
-  artifactKey: Guid(ec65fb1c3c318014aba7cbf55025cee3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/items/flare_gun.glb using Guid(ec65fb1c3c318014aba7cbf55025cee3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4da34eca7bcec0ddd95b453f0a8fc717') in 0.0106865 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot
-  artifactKey: Guid(8d9b4c3715bbb0e48b04ca958e717ba3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot using Guid(8d9b4c3715bbb0e48b04ca958e717ba3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '922ddc1f60c24414b8c0a13380c8c111') in 0.0082265 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/docks/fish_crate_full.glb
-  artifactKey: Guid(21cbd1bb45426a64ba9221e3478cad0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/docks/fish_crate_full.glb using Guid(21cbd1bb45426a64ba9221e3478cad0e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '24fb9ae9c91081819fc057582694e710') in 0.0099215 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/abyss.png
-  artifactKey: Guid(d15861284c62f9143b87fcb307a151d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/abyss.png using Guid(d15861284c62f9143b87fcb307a151d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0ed69bfa04b9fc523628c7b278eb477e') in 0.0185687 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/rope_coil/rope_coil.mtl
-  artifactKey: Guid(94d76ab33d19e5449aa062aead1a19fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/rope_coil/rope_coil.mtl using Guid(94d76ab33d19e5449aa062aead1a19fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c9adc31fc52618bd04fbfda6c07638bb') in 0.0096863 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/boats
-  artifactKey: Guid(e69d0be360cdb8a42a2227bfada3efa9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/boats using Guid(e69d0be360cdb8a42a2227bfada3efa9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e7cfd658c98679bd434b44de231edd64') in 0.0103601 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/abyss/barnacle_cluster/barnacle_cluster.png
-  artifactKey: Guid(1b50c2cb60b52054ca9a113af5bf9d1e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/abyss/barnacle_cluster/barnacle_cluster.png using Guid(1b50c2cb60b52054ca9a113af5bf9d1e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'aaa60aa4ee49c24f032cfc32567b36a5') in 0.01292 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000035 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/props.csv
-  artifactKey: Guid(394ca782dd152484aa0555b7b6299cf4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/props.csv using Guid(394ca782dd152484aa0555b7b6299cf4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f345866c0c85bb0c5bdf31cb3f5bfb8b') in 0.0111868 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/rope_coil/rope_coil.obj
-  artifactKey: Guid(626b3f0cbd2f87944bf6da2370b6ad8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/rope_coil/rope_coil.obj using Guid(626b3f0cbd2f87944bf6da2370b6ad8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '67a36e6673ea5c71b1799793ecd46407') in 0.0166852 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/bollard_iron
-  artifactKey: Guid(d071104a9945dbc45a2f8c9b417ef104) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/bollard_iron using Guid(d071104a9945dbc45a2f8c9b417ef104) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '19b6584e94e6ea591e3cf0235e7a571c') in 0.0094751 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/showcase.gd
-  artifactKey: Guid(334119ce05dc7b9418d54278c84f124d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/showcase.gd using Guid(334119ce05dc7b9418d54278c84f124d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3062d88fcf8b86cad7055a30903d92e4') in 0.0111111 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/boats/ship_wheel.glb
-  artifactKey: Guid(a382486c352035847aff294be878d381) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/boats/ship_wheel.glb using Guid(a382486c352035847aff294be878d381) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a7422721a3a11fe3aed3e2c87684af15') in 0.0091379 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/docks/buoy_mooring.glb
-  artifactKey: Guid(277a17c3fbcfcf04793fd73b7ee2b85f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/docks/buoy_mooring.glb using Guid(277a17c3fbcfcf04793fd73b7ee2b85f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8361be9990ed1ffba0d4e68f64261538') in 0.0099926 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/abyss
-  artifactKey: Guid(237c5315546b95b40b6e6d322c9f0d5d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/abyss using Guid(237c5315546b95b40b6e6d322c9f0d5d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '41d075789d28d1c716d2ef82a4a6bf7a') in 0.0097126 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/lobster_trap/lobster_trap.png
-  artifactKey: Guid(df1728664d529ef4ca54c6982f83d5ab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/lobster_trap/lobster_trap.png using Guid(df1728664d529ef4ca54c6982f83d5ab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0908a4fce63b2d57033871809af4b835') in 0.012155 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/cobble.png
-  artifactKey: Guid(d0f5a0b1c24290b49911fcb4131df6fd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/cobble.png using Guid(d0f5a0b1c24290b49911fcb4131df6fd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8d7eadacaa46fd7522f0b6a200927101') in 0.0178772 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/boats/ship_wheel
-  artifactKey: Guid(4557d91d8770f8e47b52b4c374b1c108) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/boats/ship_wheel using Guid(4557d91d8770f8e47b52b4c374b1c108) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e07a35823472f7e6020b5aeeff57644f') in 0.0092711 seconds
+  Time since last request: 0.000012 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/panel.png
+  artifactKey: Guid(010e263d38e6a3743a006bf9514f829d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/panel.png using Guid(010e263d38e6a3743a006bf9514f829d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '54c46f847c909bdec76fb1d2d937615f') in 0.0092875 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000012 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/lighthouse/storm_lantern/storm_lantern.obj
-  artifactKey: Guid(4ea1319cd3ccd584886413a770c6a281) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/lighthouse/storm_lantern/storm_lantern.obj using Guid(4ea1319cd3ccd584886413a770c6a281) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '93c61dd179c330e13eeb4864b4524381') in 0.0172634 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/lighthouse/storm_lantern
-  artifactKey: Guid(4e382eb24d13ebd499d475082134dc33) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/lighthouse/storm_lantern using Guid(4e382eb24d13ebd499d475082134dc33) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ee115a23649904bce13bc95ec08fde03') in 0.0084271 seconds
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/blob.png
+  artifactKey: Guid(6f08b42880528e643bb806898a0472d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/demo/textures/blob.png using Guid(6f08b42880528e643bb806898a0472d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'be2299d028a7f0c018be90b96e2c3663') in 0.0073553 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/boats.png
-  artifactKey: Guid(ca6fc6882e3b3eb4ca4049cf6e889f71) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/boats.png using Guid(ca6fc6882e3b3eb4ca4049cf6e889f71) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '87c3ad51075827fb01491cb3ed4048d5') in 0.0124074 seconds
+  Time since last request: 0.000013 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/abyss.png
+  artifactKey: Guid(d15861284c62f9143b87fcb307a151d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/abyss.png using Guid(d15861284c62f9143b87fcb307a151d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3a24f275ceb079ee4e32403446b73125') in 0.007557 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/docks
-  artifactKey: Guid(d223b5f31e340054fa390cc0b360a4b8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/docks using Guid(d223b5f31e340054fa390cc0b360a4b8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '51cae9b395c4db9fc3a4d3b9afbe64ac') in 0.008959 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+  Time since last request: 0.000023 seconds.
+  path: Assets/Misc/InputSystem_Actions.inputactions
+  artifactKey: Guid(052faaac586de48259a63d0c4782560b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Misc/InputSystem_Actions.inputactions using Guid(052faaac586de48259a63d0c4782560b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0fc1bf6a5a94ff2ac0a8a427df9d2fd9') in 0.1408002 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/docks.png
-  artifactKey: Guid(5f1ebf2c4769c4e4eb835f0b26d6f553) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/docks.png using Guid(5f1ebf2c4769c4e4eb835f0b26d6f553) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'df69dde014f630f0da39ae8adab1a5d8') in 0.0220515 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/rope_coil/rope_coil.png
-  artifactKey: Guid(363645fe010f09946896b86e96042292) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/rope_coil/rope_coil.png using Guid(363645fe010f09946896b86e96042292) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c54fbc00326467f0344d60810f26a3bd') in 0.0150343 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/abyss
-  artifactKey: Guid(d7cb4b6be783df247973e291ba2d28a0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/abyss using Guid(d7cb4b6be783df247973e291ba2d28a0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '20298df891e8af276531cd578aeb306f') in 0.0093741 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/lighthouse.png
-  artifactKey: Guid(1ac24f0c945193d4fa6c8c146aa56d55) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/lighthouse.png using Guid(1ac24f0c945193d4fa6c8c146aa56d55) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5f17551be5bf7b8a1f9b378b5f2c4caf') in 0.0146627 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/docks/bollard_iron.glb
-  artifactKey: Guid(d921ea297d2518943a527e2121dd728c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/docks/bollard_iron.glb using Guid(d921ea297d2518943a527e2121dd728c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '45a150b0d831b2e11b71ac6709b09e21') in 0.0105224 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/docks/rope_coil.glb
-  artifactKey: Guid(18144513387778b4e98ee306a99ef646) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/docks/rope_coil.glb using Guid(18144513387778b4e98ee306a99ef646) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '00dcbb3af54dce4326fc20aff68808e3') in 0.0111198 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/station.png
-  artifactKey: Guid(0bebbe2426dc40d459f85fe9e49ff060) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/station.png using Guid(0bebbe2426dc40d459f85fe9e49ff060) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd8cc36e99447ac71044feab3413582b7') in 0.0274568 seconds
+  Time since last request: 0.000019 seconds.
+  path: Assets/Objects/New Render Texture.renderTexture
+  artifactKey: Guid(82a85e7a5c19d4846b6d6263a71f1f16) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/New Render Texture.renderTexture using Guid(82a85e7a5c19d4846b6d6263a71f1f16) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '99f4b7eb546d9ae31aed230615278bc7') in 0.009594 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000016 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/boats/ship_wheel/ship_wheel.png
-  artifactKey: Guid(f99b7cdb7c10ccc4ba17bf3b2b8019c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/boats/ship_wheel/ship_wheel.png using Guid(f99b7cdb7c10ccc4ba17bf3b2b8019c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6c0c1db6da90531353be4dfdf24bc0fb') in 0.0145503 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+  path: Assets/Scripts/IInteractable.cs
+  artifactKey: Guid(9f00df4b830215a45bf31904e35edf05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/IInteractable.cs using Guid(9f00df4b830215a45bf31904e35edf05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c860479f541dfe06988a5a208b0ce59e') in 0.0037865 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/boats
-  artifactKey: Guid(530143e015762064c8bd72bb882d07b9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/boats using Guid(530143e015762064c8bd72bb882d07b9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0293beecc138602b4c93ff431f099e6a') in 0.1465263 seconds
+  Time since last request: 0.000030 seconds.
+  path: Assets/Objects/Fishing Rod/Materials/Albedo 3.mat
+  artifactKey: Guid(3232c1cdd95f2754d9bb519a3206880e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/Fishing Rod/Materials/Albedo 3.mat using Guid(3232c1cdd95f2754d9bb519a3206880e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b1b91b18a06f22c18c4faa337b75c6ed') in 0.0088857 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/items/flare_gun.glb
+  artifactKey: Guid(acc6bf215e1cc6b44ac312ed169e2275) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/items/flare_gun.glb using Guid(acc6bf215e1cc6b44ac312ed169e2275) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '65c0ab58e4c8882eae49805071fa35ca') in 0.0030482 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000019 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/lighthouse
-  artifactKey: Guid(8a4eeb1285813a146bae5d3974bc656f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/lighthouse using Guid(8a4eeb1285813a146bae5d3974bc656f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6cba087ba1210379f7f6ee086dbcb3d1') in 0.0090279 seconds
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/abyss/barnacle_cluster.glb
+  artifactKey: Guid(f161db79e2adf84419d9523dd39e16f9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/abyss/barnacle_cluster.glb using Guid(f161db79e2adf84419d9523dd39e16f9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4698c2c3b9d84eb58c8417ce8f435f0f') in 0.0031732 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/station
-  artifactKey: Guid(d20644de8b85d094fa47ae6f8e49c670) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/GLB/station using Guid(d20644de8b85d094fa47ae6f8e49c670) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '576bc42e4334b1bc4ae3a99ef141e730') in 0.0090152 seconds
+  Time since last request: 0.000016 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/buoy_mooring/buoy_mooring.png
+  artifactKey: Guid(5d19ec007d29b5d478ccc597b73a1d33) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/buoy_mooring/buoy_mooring.png using Guid(5d19ec007d29b5d478ccc597b73a1d33) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '954f0c210536d9896fee47e49ca0bf5b') in 0.0072951 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/buoy_mooring/buoy_mooring.mtl
-  artifactKey: Guid(f6c2edf48eaea2d46a8a5f7d4f0b6ccb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/buoy_mooring/buoy_mooring.mtl using Guid(f6c2edf48eaea2d46a8a5f7d4f0b6ccb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9b36a2c86924c886873c2f70525e24e0') in 0.0108084 seconds
+  Time since last request: 0.000017 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/buoy_mooring/buoy_mooring.obj
+  artifactKey: Guid(447c663cb7a6be34989030ee1016e2f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/buoy_mooring/buoy_mooring.obj using Guid(447c663cb7a6be34989030ee1016e2f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b74a7270a8b80af258a627ba610b2f98') in 0.0084613 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/boats/ship_wheel.glb
+  artifactKey: Guid(a382486c352035847aff294be878d381) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Godot/psx_sea_horror_props/boats/ship_wheel.glb using Guid(a382486c352035847aff294be878d381) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'af5f9703e1376f9bca28c9755b3f6f5d') in 0.0031573 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/bollard_iron/bollard_iron.obj
+  artifactKey: Guid(f0c10113bf9cc8641931716c66462075) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Models/OBJ/docks/bollard_iron/bollard_iron.obj using Guid(f0c10113bf9cc8641931716c66462075) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '01b340308e96e687057b2c6ab02f45a1') in 0.0105352 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/lighthouse.png
+  artifactKey: Guid(1ac24f0c945193d4fa6c8c146aa56d55) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/PSX_SEA_HORROR_PROPS_Free_Sampler/PSX_SEA_HORROR_PROPS_Free_Sampler/Catalog/lighthouse.png using Guid(1ac24f0c945193d4fa6c8c146aa56d55) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '888c99c069e127d891bd67b1f5f642f1') in 0.0064541 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Animations/CraneAnimatorController.controller
+  artifactKey: Guid(4457f955533573a488e8084e4d981191) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Animations/CraneAnimatorController.controller using Guid(4457f955533573a488e8084e4d981191) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '06c471705e5d17e48db8be9be9ab840a') in 0.0101999 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Objects/wooden-boat/Materials/Boat___Base_color.mat
+  artifactKey: Guid(d3725225741e2b840bf8f9880729315e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Objects/wooden-boat/Materials/Boat___Base_color.mat using Guid(d3725225741e2b840bf8f9880729315e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f5600f9e180f61f7eaca13452944ef48') in 0.0088561 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Misc/Settings/PC_RPAsset.asset
+  artifactKey: Guid(4b83569d67af61e458304325a23e5dfd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Misc/Settings/PC_RPAsset.asset using Guid(4b83569d67af61e458304325a23e5dfd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6a358f930faa2629b3b85652bb9b5f5c') in 0.0276475 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 42.916463 seconds.
+  path: Packages/com.unity.shadergraph/Editor/Resources/UXML/Blackboard/SGBlackboardRow.uxml
+  artifactKey: Guid(5029c7a42d2731a4599f3f85f37ea5a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.shadergraph/Editor/Resources/UXML/Blackboard/SGBlackboardRow.uxml using Guid(5029c7a42d2731a4599f3f85f37ea5a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f27a743d14c2dde29fd73245c2bc4ba0') in 0.0016232 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+DirectoryNotFoundException: Could not find a part of the path "C:\Users\csullca000\Documents\GitHub\Chirstopher_SullcapumaFall2026Final\Chirstopher_SullcapumaFall2026Final_ UNITY\Library\PackageCache\com.unity.visualscripting@191c0d7e3b69\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll"
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <1eb9db207454431c84a47bcd81e79c37>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00000] in <1eb9db207454431c84a47bcd81e79c37>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare)
+  at Mono.Cecil.ModuleDefinition.GetFileStream (System.String fileName, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share) [0x00006] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.ModuleDefinition.ReadModule (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00008] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at Mono.Cecil.AssemblyDefinition.ReadAssembly (System.String fileName, Mono.Cecil.ReaderParameters parameters) [0x00000] in <4e339395f8074c75847e518298d9c5fd>:0 
+  at UnityEditor.AssemblyValidation.LoadAssemblyDefinitions (System.String[] assemblyPaths, System.String[] searchPaths) [0x00048] in <b95741d8534d46b7b21ea8475977e676>:0 
+  at UnityEditor.AssemblyValidation.ValidateAssemblies (System.String[] assemblyPaths, System.Boolean enableLogging) [0x00007] in <b95741d8534d46b7b21ea8475977e676>:0 
+
+- Loaded All Assemblies, in  0.481 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 0.67 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.559 seconds
+Domain Reload Profiling: 1038ms
+	BeginReloadAssembly (158ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (41ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (20ms)
+	LoadAllAssembliesAndSetupDomain (270ms)
+		LoadAssemblies (177ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (156ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (139ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (559ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (436ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (121ms)
+			ProcessInitializeOnLoadAttributes (232ms)
+			ProcessInitializeOnLoadMethodAttributes (69ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (16ms)
+Refreshing native plugins compatible for Editor in 0.81 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 18 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (4.4 MB). Loaded Objects now: 7879.
+Memory consumption went from 170.5 MB to 166.1 MB.
+Total: 6.583500 ms (FindLiveObjects: 0.526000 ms CreateObjectMapping: 0.279700 ms MarkObjects: 4.370100 ms  DeleteObjects: 1.406800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
 AssetImportWorker is now disconnected from the server
 Process exiting

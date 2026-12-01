@@ -7,6 +7,7 @@ public class PlayerMove_Script : MonoBehaviour
 {
     //Variables
     public static PlayerMove_Script Instance;
+    public PlayerInteract_Script _PlayerInteract_Script;
 
     public Rigidbody myRB;
     public float playerSpeed;
@@ -31,8 +32,10 @@ public class PlayerMove_Script : MonoBehaviour
         //playerSpeed = basePlayerSpeed;
     }
 
-
-    [SerializeField] private IInteractable interactableInstance;
+    private void Start()
+    {
+        _PlayerInteract_Script = PlayerInteract_Script.Instance;
+    }
 
     void Update()
     {
@@ -85,9 +88,9 @@ public class PlayerMove_Script : MonoBehaviour
     {
         Debug.Log("Interact pressed");
 
-        if (interactableInstance != null)
+        if (_PlayerInteract_Script.GetIInstance() != null)
         {
-            interactableInstance.InteractLogic();
+            _PlayerInteract_Script.GetIInstance().InteractLogic();
         }
 
 
@@ -98,18 +101,6 @@ public class PlayerMove_Script : MonoBehaviour
 
     }
 
-
-
-    public void SetIInstance(IInteractable interactable)
-    {
-        //Debug.Log("Set Interact instance to: " + interactableInstance);
-        interactableInstance = interactable;
-    }
-
-    public void ClearInstance()
-    {
-        interactableInstance = null;
-    }
 
 
 }

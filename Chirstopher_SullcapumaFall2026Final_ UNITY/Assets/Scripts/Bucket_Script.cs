@@ -2,25 +2,47 @@ using UnityEngine;
 
 public class Bucket_Script : MonoBehaviour, IInteractable
 {
-    PlayerHandling_Script _PlayerHandling_Script;
+    PlayerCarry_Script _PlayerCarry_Script;
 
 
     void Start()
     {
-        _PlayerHandling_Script = PlayerHandling_Script.Instance;
+        _PlayerCarry_Script = PlayerCarry_Script.Instance;
     }
 
 
     public void InteractLogic()
     {
-        Debug.Log("test");
-
-        if (_PlayerHandling_Script.GetHeldObject().transform.gameObject.CompareTag("Fish"))
+        if (CanInteract())
         {
-            Debug.Log("Place Fih");
-            Destroy(_PlayerHandling_Script.GetHeldObject());
-            _PlayerHandling_Script.GetHeldObject().layer = 1;
+            if (_PlayerCarry_Script.GetHeldObject() != null)
+            {
+                if (_PlayerCarry_Script.GetHeldObject().transform.gameObject.CompareTag("Fish"))
+                {
+                    Destroy(_PlayerCarry_Script.GetHeldObject());
+                    _PlayerCarry_Script.ClearCarryObject();
+                }
+            }
         }
+    }
 
+
+    public bool CanInteract()
+    {
+        if (_PlayerCarry_Script.IsHoldingObject())
+        {
+            if (_PlayerCarry_Script.GetHeldObject().CompareTag("Fish"))
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
+        else
+        {
+            return true;
+        }
     }
 }
