@@ -1,5 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.Collections.Generic;
+using System.Collections;
 
 public class PlayerMove_Script : MonoBehaviour
 {
@@ -18,6 +20,8 @@ public class PlayerMove_Script : MonoBehaviour
     KeyCode leftKey = KeyCode.A;
     KeyCode rightKey = KeyCode.D;
 
+    KeyCode interactKey = KeyCode.E;
+    public bool interactLock = false;
 
     private void Awake()
     {
@@ -26,6 +30,9 @@ public class PlayerMove_Script : MonoBehaviour
         myRB = GetComponent<Rigidbody>();
         //playerSpeed = basePlayerSpeed;
     }
+
+
+    [SerializeField] private IInteractable interactableInstance;
 
     void Update()
     {
@@ -49,6 +56,13 @@ public class PlayerMove_Script : MonoBehaviour
             moveX += 1f;
         }
 
+        if (Input.GetKey(interactKey) && !interactLock)
+        {
+            interactLock = true;
+            Interact();
+        }
+
+
         moveDirection = orientation.forward * moveZ + orientation.right * moveX;
 
         moveDirection = moveDirection.normalized;
@@ -57,6 +71,8 @@ public class PlayerMove_Script : MonoBehaviour
 
     private void FixedUpdate()
     {
+
+
         Move();
     }
 
@@ -65,5 +81,34 @@ public class PlayerMove_Script : MonoBehaviour
         Vector3 targetVeloctiy = moveDirection * playerSpeed;
         myRB.linearVelocity = new Vector3(targetVeloctiy.x, myRB.linearVelocity.y, targetVeloctiy.z);
     }
+
+
+    IEnumerator Interact()
+    {
+        Debug.Log("Interact pressed");
+
+        if (interactableInstance != null)
+        {
+            interactableInstance.InteractLogic();
+        }
+
+        yield return new WaitForSeconds(0.1f);
+
+        interactLock = false;
+    }
+
+
+
+    public void SetIInstance(IInteractable interactable)
+    {
+        Debug.Log("Set Interact instance to: " + interactableInstance);
+        interactableInstance = interactable;
+    }
+
+    public void ClearInstance()
+    {
+        interactableInstance = null;
+    }
+
 
 }

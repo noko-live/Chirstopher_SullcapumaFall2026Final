@@ -14,21 +14,17 @@ public class PlayerHandling_Script : MonoBehaviour
     public Ray ray;
     public GameObject pointer;
 
+    PlayerMove_Script playerMove;
+
     private void Awake()
     {
         Instance = this;
     }
 
-    void Start()
+    private void Start()
     {
-
+        playerMove = PlayerMove_Script.Instance;
     }
-
-    private void Update()
-    {
-
-    }
-
 
     void FixedUpdate()
     {
@@ -38,33 +34,22 @@ public class PlayerHandling_Script : MonoBehaviour
         if (Physics.Raycast(ray.origin, ray.direction, out hit, 1000, interactable))
         {
             Collider objectHit = hit.collider;
-            Debug.Log(objectHit);
-
+            //Debug.Log(objectHit);
 
             pointer.SetActive(true);
 
-            if (!carryingObject && Input.GetKey(interactKey))
+            if (!carryingObject)
             {
-                if (objectHit != null && objectHit.transform.gameObject.CompareTag("Boat"))
+                if (objectHit.transform.gameObject.CompareTag("Interactable"))
                 {
-                    if (objectHit.transform.gameObject.CompareTag("Interactable"))
-                    {
-                        Debug.Log("found objecct");
-                        objectHit.gameObject.SetActive(false);
-
-                        objectHit.gameObject.SendMessage("PlayerInteract");
-                    }
-                    else if (objectHit.transform.gameObject.CompareTag("FishingRod"))
-                    {
-                        Debug.Log("Rod Interacted");
-                    }
+                    playerMove.SetIInstance(objectHit.transform.gameObject.GetComponent<IInteractable>());
                 }
-
             }
         }
         else
         {
             pointer.SetActive(false);
+            playerMove.ClearInstance();
         }
 
         DrawLinePOV();

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 
 public class FishingGameScript : MonoBehaviour
 {
+    public static FishingGameScript Instance;
 
     public List<FishClass> Epi_Fish;
     public List<FishClass> Meso_Fish;
@@ -10,15 +11,23 @@ public class FishingGameScript : MonoBehaviour
     public List<FishClass> Abyssal_Fish;
     public List<FishClass> Trench_Fish;
 
+    public List<float> Active_FishingPool = new List<float>();
 
-
-    [ContextMenu("Get Random Fish")]
-    public void GetLevel0_FishPool()
+    public void Awake()
     {
-        GetRandomFish(SetFishingPool(100, 45, 10, 0, 0));
+        Instance = this;
     }
 
-    List<float> SetFishingPool(float Epi_Chance, float Meso_Chance, float Bathy_Chance, float Abyssal_Chance, float Trench_Chance)
+
+
+    [ContextMenu("Set FishingPool to 0")]
+    public void Set_Level0_FishPool()
+    {
+        SetFishingPool(100, 45, 10, 0, 0);
+    }
+
+ 
+    public void SetFishingPool(float Epi_Chance, float Meso_Chance, float Bathy_Chance, float Abyssal_Chance, float Trench_Chance)
     {
         float Total_Odds = Epi_Chance + Meso_Chance + Bathy_Chance + Abyssal_Chance + Trench_Chance;
 
@@ -32,10 +41,10 @@ public class FishingGameScript : MonoBehaviour
         chanceList.Add(Trench_Chance);
 
 
-        return chanceList;
+        Active_FishingPool = chanceList;
     }
 
-    FishClass GetRandomFish(List<float> chanceList)
+    public FishClass GetRandomFish()
     {
 
         float randomDigit = Mathf.Round(Random.Range(1, 101));
@@ -43,7 +52,7 @@ public class FishingGameScript : MonoBehaviour
 
 
         int i = 0;
-        foreach (float odd in chanceList)
+        foreach (float odd in Active_FishingPool)
         {
             i++;
 

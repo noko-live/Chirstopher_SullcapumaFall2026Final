@@ -1,0 +1,11 @@
+name,category,triangles,vertices,width_m,height_m,depth_m,texture_px,cutout,glow,mount,description,glb,obj
+bollard_iron,docks,214,150,0.460,0.530,0.460,128,no,no,floor,Cast-iron mooring bollard on a bolted plate,Models/GLB/docks/bollard_iron.glb,Models/OBJ/docks/bollard_iron/bollard_iron.obj
+lobster_trap,docks,518,549,0.980,0.427,0.600,128,yes,no,floor,Wooden lath lobster trap with net ends and a marker float,Models/GLB/docks/lobster_trap.glb,Models/OBJ/docks/lobster_trap/lobster_trap.obj
+rope_coil,docks,492,350,0.757,0.267,0.964,128,no,no,floor,Coil of thick mooring rope with the loose end trailing out,Models/GLB/docks/rope_coil.glb,Models/OBJ/docks/rope_coil/rope_coil.obj
+buoy_mooring,docks,300,215,0.900,1.059,0.877,128,no,no,floor,"Steel mooring buoy in faded red and white with a lifting ring, fouled below the waterline",Models/GLB/docks/buoy_mooring.glb,Models/OBJ/docks/buoy_mooring/buoy_mooring.obj
+fish_crate_full,docks,522,639,0.600,0.328,0.422,128,no,no,floor,Slatted wooden fish box heaped with silver fish on crushed ice,Models/GLB/docks/fish_crate_full.glb,Models/OBJ/docks/fish_crate_full/fish_crate_full.obj
+ship_wheel,boats,604,534,0.840,1.375,0.465,128,no,no,floor,Wooden ship's wheel with turned spokes and a brass hub on a pedestal,Models/GLB/boats/ship_wheel.glb,Models/OBJ/boats/ship_wheel/ship_wheel.obj
+storm_lantern,lighthouse,406,343,0.219,0.385,0.178,128,no,yes,floor,"Red hurricane storm lantern, lit",Models/GLB/lighthouse/storm_lantern.glb,Models/OBJ/lighthouse/storm_lantern/storm_lantern.obj
+diving_helmet,station,841,720,0.442,0.489,0.453,128,no,no,floor,"Copper standard diving helmet with brass ports, cracked faceplate",Models/GLB/station/diving_helmet.glb,Models/OBJ/station/diving_helmet/diving_helmet.obj
+barnacle_cluster,abyss,549,431,0.490,0.216,0.389,128,no,no,floor,Clump of big barnacles on a lump of fleshy growth,Models/GLB/abyss/barnacle_cluster.glb,Models/OBJ/abyss/barnacle_cluster/barnacle_cluster.obj
+flare_gun,items,268,394,0.238,0.047,0.182,64,no,no,floor,Orange 26.5 mm signal flare pistol,Models/GLB/items/flare_gun.glb,Models/OBJ/items/flare_gun/flare_gun.obj
