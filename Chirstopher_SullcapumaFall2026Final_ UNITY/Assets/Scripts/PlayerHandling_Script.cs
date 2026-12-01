@@ -8,11 +8,16 @@ public class PlayerHandling_Script : MonoBehaviour
     public static PlayerHandling_Script Instance;
 
     bool carryingObject = false;
+    public GameObject HeldObject;
+    bool isHoldingFish = false;
+    
+
     public Camera playerCam;
-    KeyCode interactKey = KeyCode.E;
     public LayerMask interactable;
     public Ray ray;
     public GameObject pointer;
+
+    public float camDistance = 3.0f;
 
     PlayerMove_Script playerMove;
 
@@ -26,12 +31,23 @@ public class PlayerHandling_Script : MonoBehaviour
         playerMove = PlayerMove_Script.Instance;
     }
 
+    private void Update()
+    {
+        
+        if(carryingObject)
+        {
+            HeldObject.transform.rotation = Quaternion.LookRotation(Camera.main.transform.forward, Camera.main.transform.up);
+            HeldObject.transform.position = Camera.main.gameObject.transform.position + Camera.main.gameObject.transform.forward * camDistance ;
+        }
+        
+    }
+
     void FixedUpdate()
     {
       
         RaycastHit hit;
         ray = new Ray(Camera.main.gameObject.transform.position, Camera.main.gameObject.transform.forward);
-        if (Physics.Raycast(ray.origin, ray.direction, out hit, 1000, interactable))
+        if (Physics.Raycast(ray.origin, ray.direction, out hit, 100, interactable))
         {
             Collider objectHit = hit.collider;
             //Debug.Log(objectHit);
@@ -40,10 +56,7 @@ public class PlayerHandling_Script : MonoBehaviour
 
             if (!carryingObject)
             {
-                if (objectHit.transform.gameObject.CompareTag("Interactable"))
-                {
-                    playerMove.SetIInstance(objectHit.transform.gameObject.GetComponent<IInteractable>());
-                }
+                playerMove.SetIInstance(objectHit.transform.gameObject.GetComponent<IInteractable>());
             }
         }
         else
@@ -54,6 +67,26 @@ public class PlayerHandling_Script : MonoBehaviour
 
         DrawLinePOV();
     }
+
+    public void CarryObject(GameObject Object)
+    {
+        carryingObject = true;
+        HeldObject = Object;
+        HeldObject.gameObject.GetComponent<Collider>().enabled = false;
+
+        if(Object.CompareTag("Fish"))
+        {
+            isHoldingFish = true;
+        }
+
+    }
+    
+    public GameObject GetHeldObject()
+    {
+        return HeldObject;
+    }
+
+
 
     void DrawLinePOV()
     {

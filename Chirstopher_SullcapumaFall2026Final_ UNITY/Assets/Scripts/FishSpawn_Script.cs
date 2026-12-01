@@ -1,0 +1,41 @@
+using UnityEngine;
+
+public class FishSpawn_Script : MonoBehaviour
+{
+    public static FishSpawn_Script Instance;
+    public GameObject Fish_Prefab;
+    public GameObject FishOnTable;
+
+
+    private void Awake()
+    {
+        Instance = this;
+    }
+
+    public bool Check_IfFishOnTable()
+    {
+        if(FishOnTable == null)
+        {
+            return false;
+        }
+        else
+        {
+            return true;
+        }    
+    }
+
+    public void SpawnFish(FishClass Chosen_Fish)
+    {
+        if (!Check_IfFishOnTable())
+        {
+            FishOnTable = Instantiate(Fish_Prefab);
+            FishOnTable.name = Chosen_Fish.getName() + " [Boat]";
+            FishOnTable.GetComponent<SpriteRenderer>().sprite = Chosen_Fish.getSprite();
+            FishOnTable.transform.position = this.gameObject.transform.position;
+            FishOnTable.transform.rotation = this.gameObject.transform.rotation;
+        }
+    }
+
+
+
+}

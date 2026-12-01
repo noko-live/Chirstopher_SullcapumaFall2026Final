@@ -6,6 +6,8 @@ TagManager:
   tags:
   - Interactable
   - Boat
+  - Fish
+  - Bucket
   layers:
   - Default
   - TransparentFX

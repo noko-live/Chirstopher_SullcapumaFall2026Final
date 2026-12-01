@@ -59,7 +59,7 @@ public class PlayerMove_Script : MonoBehaviour
         if (Input.GetKey(interactKey) && !interactLock)
         {
             interactLock = true;
-            Interact();
+            StartCoroutine(Interact());
         }
 
 
@@ -71,8 +71,6 @@ public class PlayerMove_Script : MonoBehaviour
 
     private void FixedUpdate()
     {
-
-
         Move();
     }
 
@@ -92,16 +90,19 @@ public class PlayerMove_Script : MonoBehaviour
             interactableInstance.InteractLogic();
         }
 
+
         yield return new WaitForSeconds(0.1f);
 
         interactLock = false;
+
+
     }
 
 
 
     public void SetIInstance(IInteractable interactable)
     {
-        Debug.Log("Set Interact instance to: " + interactableInstance);
+        //Debug.Log("Set Interact instance to: " + interactableInstance);
         interactableInstance = interactable;
     }
 

@@ -37,7 +37,7 @@ public class FishClass : ScriptableObject
     public string getName() { return fish_name; }
     public string getDescription() { return fish_description; }
     public float getChanceToCatch() { return chance_to_catch; }
-
+    public Sprite getSprite() { return fish_sprite; }
 
 
 

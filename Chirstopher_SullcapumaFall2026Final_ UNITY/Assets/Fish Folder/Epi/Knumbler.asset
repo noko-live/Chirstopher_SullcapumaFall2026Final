@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishClass
   fish_name: Knumbler
   fish_description: Description not set
-  fish_sprite: {fileID: 0}
+  fish_sprite: {fileID: 21300000, guid: 2681b62c4d87dcd4f8cb9f95ba6ac29c, type: 3}
   _fishLevel: 0

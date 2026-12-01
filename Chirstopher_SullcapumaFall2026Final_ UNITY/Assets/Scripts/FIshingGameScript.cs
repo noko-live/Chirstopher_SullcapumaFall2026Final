@@ -1,9 +1,11 @@
 using UnityEngine;
 using System.Collections.Generic;
+using System.Collections;
 
 public class FishingGameScript : MonoBehaviour
 {
     public static FishingGameScript Instance;
+    AudioManager_Script _AudioManager_Script;
 
     public List<FishClass> Epi_Fish;
     public List<FishClass> Meso_Fish;
@@ -12,21 +14,80 @@ public class FishingGameScript : MonoBehaviour
     public List<FishClass> Trench_Fish;
 
     public List<float> Active_FishingPool = new List<float>();
+    public FishClass Current_Catch;
+
+    bool fishingTimer = false;
+    bool cancelSearch = false;
 
     public void Awake()
     {
         Instance = this;
     }
 
-
+    private void Start()
+    {
+        _AudioManager_Script = AudioManager_Script.Instance;
+        Set_Level0_FishPool();
+    }
 
     [ContextMenu("Set FishingPool to 0")]
     public void Set_Level0_FishPool()
     {
-        SetFishingPool(100, 45, 10, 0, 0);
+        SetFishingPool(100, 0, 0, 0, 0);
     }
 
- 
+    public FishClass GetCurrentCatch()
+    {
+        return Current_Catch;
+    }
+    public void ClearCurrentCatch()
+    {
+        Current_Catch = null;
+    }
+
+    public void SearchForFish()
+    {
+        if(!fishingTimer)
+        {
+            StartCoroutine(FishSearchTime());
+        }
+        
+    }
+
+    IEnumerator FishSearchTime()
+    {
+        fishingTimer = true;
+        Debug.Log("Searching for Fish");
+
+        float time = Random.Range(10f, 15f);
+
+
+        yield return new WaitForSeconds(time);
+
+        if(!cancelSearch)
+        {
+            Current_Catch = GetRandomFishFromPool();
+            _AudioManager_Script.PlayBellSound();
+        }
+        else
+        {
+            cancelSearch = false;
+        }
+    }
+
+    public void EndSearch() 
+    {
+        fishingTimer = false; 
+        if(Current_Catch == null)
+        {
+            Debug.Log("Search Canceled");
+            cancelSearch = true;
+        }
+
+        _AudioManager_Script.StopBellSounds();
+
+    }
+
     public void SetFishingPool(float Epi_Chance, float Meso_Chance, float Bathy_Chance, float Abyssal_Chance, float Trench_Chance)
     {
         float Total_Odds = Epi_Chance + Meso_Chance + Bathy_Chance + Abyssal_Chance + Trench_Chance;
@@ -44,7 +105,7 @@ public class FishingGameScript : MonoBehaviour
         Active_FishingPool = chanceList;
     }
 
-    public FishClass GetRandomFish()
+    public FishClass GetRandomFishFromPool()
     {
 
         float randomDigit = Mathf.Round(Random.Range(1, 101));
@@ -62,7 +123,7 @@ public class FishingGameScript : MonoBehaviour
             }
         }
 
-        FishClass caughtF;
+        FishClass caughtF = GetRandom_Epi();
 
         switch (finalType)
         {
@@ -91,7 +152,8 @@ public class FishingGameScript : MonoBehaviour
                 Debug.Log("Fail to catch");
                 break;
         }
-        return null;
+
+        return caughtF;
 
     }
 
