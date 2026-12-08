@@ -15,15 +15,15 @@ public class Bucket_Script : MonoBehaviour, IInteractable
     {
         if (CanInteract())
         {
-            if (_PlayerCarry_Script.GetHeldObject() != null)
+            _PlayerCarry_Script.CarryObject(gameObject);
+
+            if(_PlayerCarry_Script.GetHeldObject().CompareTag("Fish"))
             {
-                if (_PlayerCarry_Script.GetHeldObject().transform.gameObject.CompareTag("Fish"))
-                {
-                    Destroy(_PlayerCarry_Script.GetHeldObject());
-                    _PlayerCarry_Script.ClearCarryObject();
-                }
+                //Add Mulch
             }
         }
+        
+
     }
 
 

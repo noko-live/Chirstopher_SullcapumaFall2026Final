@@ -8,7 +8,12 @@ public class PlayerCarry_Script : MonoBehaviour
     public GameObject HeldObject;
     bool isHoldingFish = false;
 
+    [Header("Item Held Transforms")]
     [SerializeField] private Transform HeldFishTransform;
+    [SerializeField] private Transform HeldBucketTransform;
+
+
+
     PlayerMove_Script playerMove;
 
     private void Awake()
@@ -30,19 +35,22 @@ public class PlayerCarry_Script : MonoBehaviour
                 HeldObject.gameObject.transform.position = HeldFishTransform.position;
                 HeldObject.gameObject.transform.rotation = HeldFishTransform.rotation;
             }
+            else if (HeldObject.CompareTag("Bucket"))
+            {
+                HeldObject.gameObject.transform.position = HeldBucketTransform.position;
+                HeldObject.gameObject.transform.rotation = HeldBucketTransform.rotation;
+            }
         }
     }
 
 
     public void CarryObject(GameObject Object)
     {
-        carryingObject = true;
-        HeldObject = Object;
-        HeldObject.gameObject.GetComponent<Collider>().enabled = false;
-
-        if (Object.CompareTag("Fish"))
+        if (!carryingObject)
         {
-            isHoldingFish = true;
+            carryingObject = true;
+            HeldObject = Object;
+            HeldObject.gameObject.GetComponent<Collider>().enabled = false;
         }
     }
 
