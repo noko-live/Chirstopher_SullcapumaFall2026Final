@@ -57,7 +57,9 @@ public class PlayerCarry_Script : MonoBehaviour
     public void ClearCarryObject()
     {
         carryingObject = false;
+        HeldObject.gameObject.GetComponent<Collider>().enabled = true;
         HeldObject = null;
+
     }
 
     public bool IsHoldingObject()

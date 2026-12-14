@@ -13,17 +13,28 @@ public class OffBoat_Script : MonoBehaviour, IInteractable
 
     public void InteractLogic()
     {
-        throw new System.NotImplementedException();
+        if (CanInteract())
+        {
+            Debug.Log("Pour mulch");
+        }
     }
-
-
-    // Finish script
-
-    bool CanInteract()
+    public bool CanInteract()
     {
-        if(_PlayerCarry_Script.GetHeldObject().)
-        return false;
-
-
+        if (_PlayerCarry_Script.IsHoldingObject())
+        {
+            if (_PlayerCarry_Script.GetHeldObject().CompareTag("Bucket"))
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
+        else
+        {
+            return false;
+        }
     }
+
 }
