@@ -75,7 +75,11 @@ public class PlayerInteract_Script : MonoBehaviour
 
     public void SetIInstance(IInteractable interactable)
     {
-        Debug.Log("Set Interact instance to: " + interactableInstance);
+        if (interactable != interactableInstance)
+        {
+            Debug.Log("Set Interact instance to: " + interactableInstance);
+        }
+
         interactableInstance = interactable;
     }
 

@@ -24,7 +24,7 @@ public class GhostPlacement_Script : MonoBehaviour,IInteractable
         PlacePos = ReferenceObject.transform.position;
         PlaceRot = ReferenceObject.transform.rotation;
 
-        Debug.Log("Ghost Position Set to: " + PlacePos);
+        //Debug.Log("Ghost Position Set to: " + PlacePos);
         Hide();
     }
 

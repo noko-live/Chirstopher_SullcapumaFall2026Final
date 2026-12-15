@@ -6,7 +6,6 @@ public class PlayerCarry_Script : MonoBehaviour
 
     bool carryingObject = false;
     public GameObject HeldObject;
-    bool isHoldingFish = false;
 
     [Header("Item Held Transforms")]
     [SerializeField] private Transform HeldFishTransform;

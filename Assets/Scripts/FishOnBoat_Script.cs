@@ -4,7 +4,7 @@ public class FishOnBoat_Script : MonoBehaviour, IInteractable
 {
     PlayerInteract_Script _PlayerInteract_Script;
     PlayerCarry_Script _PlayerCarry_Script;
-
+    FishClass FishInfo;
 
     void Start()
     {
@@ -15,5 +15,15 @@ public class FishOnBoat_Script : MonoBehaviour, IInteractable
     public void InteractLogic()
     {
         _PlayerCarry_Script.CarryObject(gameObject);
+    }
+
+    public void SetFishInformation(FishClass info)
+    {
+        FishInfo = info;
+    }
+
+    public FishClass GetFishInfo()
+    {
+        return FishInfo;
     }
 }

@@ -36,6 +36,12 @@ public class FishingGameScript : MonoBehaviour
         SetFishingPool(100, 0, 0, 0, 0);
     }
 
+    [ContextMenu("Set FishingPool to 2")]
+    public void Set_LevelWack_FishPool()
+    {
+        SetFishingPool(40, 30, 10, 0, 0);
+    }
+
     public FishClass GetCurrentCatch()
     {
         return Current_Catch;
@@ -88,6 +94,28 @@ public class FishingGameScript : MonoBehaviour
 
     }
 
+    public void CalculateFishPoolFromMulch(int epi, int meso, int bathy, int abyssal, int trench)
+    {
+        //Number is 33 because there is only 3 slots in the bucket
+        int epi_total = epi * 33;
+        int meso_total = meso * 33;
+        int bahty_total = bathy * 33;
+        int abyssal_total = abyssal * 33;
+        int trench_total = trench * 33;
+
+        trench_total =+ (int)Mathf.Round(abyssal_total / .25f);
+        abyssal_total =+ (int)Mathf.Round(bahty_total / .25f);
+        bahty_total =+ (int)Mathf.Round(meso_total / .25f);
+        meso_total =+ (int)Mathf.Round(epi_total / .25f);
+
+
+
+
+
+
+    }
+
+
     public void SetFishingPool(float Epi_Chance, float Meso_Chance, float Bathy_Chance, float Abyssal_Chance, float Trench_Chance)
     {
         float Total_Odds = Epi_Chance + Meso_Chance + Bathy_Chance + Abyssal_Chance + Trench_Chance;
@@ -105,46 +133,68 @@ public class FishingGameScript : MonoBehaviour
         Active_FishingPool = chanceList;
     }
 
+    [ContextMenu("GetRandomFishFromPool")]
     public FishClass GetRandomFishFromPool()
     {
 
-        float randomDigit = Mathf.Round(Random.Range(1, 101));
-        int finalType = 0;
-
-
-        int i = 0;
-        foreach (float odd in Active_FishingPool)
+        float totalpool = 0f;
+        for (int i = 0; i < Active_FishingPool.Count; i++)
         {
-            i++;
-
-            if (randomDigit <= odd)
+            if (Active_FishingPool[i] > 0f)
             {
-                finalType = i;
+                totalpool += Active_FishingPool[i];
             }
         }
 
-        FishClass caughtF = GetRandom_Epi();
+
+        float randomDigit = Random.Range(0f, totalpool);
+        float fishSearch = 0f;
+        int finalType = 0;
+        int lastNonZeroIndex = -1;
+
+        for (int i = 0; i < Active_FishingPool.Count; i++)
+        {
+
+            fishSearch += Active_FishingPool[i];
+
+            lastNonZeroIndex = i;
+
+            if (randomDigit <= fishSearch)
+            {
+                finalType = i;
+                break; 
+            }
+
+        }
+
+        if (finalType == -1)
+        {
+            finalType = lastNonZeroIndex;
+        }
+
+
+        FishClass caughtF = null;
 
         switch (finalType)
         {
-            case 1:
+            case 0:
                 caughtF = GetRandom_Epi();
                 Debug.Log(caughtF.getName() + " (Epi) " + "["+randomDigit+"]," +  " fish pulled" );
 
                 break;
-            case 2:
+            case 1:
                 caughtF = GetRandom_Meso();
                 Debug.Log(caughtF.getName() + " (Meso) " + "["+randomDigit+"]," +  " fish pulled");
                 break;
-            case 3:
+            case 2:
                 caughtF = GetRandom_Bathy();
                 Debug.Log(caughtF.getName() + " (Bathy) " + "["+randomDigit+"]," +   " fish pulled");
                 break;
-            case 4:
+            case 3:
                 caughtF = GetRandom_Abyssal();
                 Debug.Log(caughtF.getName() + " (Abyssal) " + "["+randomDigit+"]," +   " fish pulled");
                 break;
-            case 5:
+            case 4:
                 caughtF = GetRandom_Trench();
                 Debug.Log(caughtF.getName() + " (Trench) " + "["+randomDigit+"]," +   " fish pulled");
                 break;
@@ -183,7 +233,6 @@ public class FishingGameScript : MonoBehaviour
     
     */
 
-    
 
 
 

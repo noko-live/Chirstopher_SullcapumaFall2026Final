@@ -33,6 +33,7 @@ public class FishSpawn_Script : MonoBehaviour
             FishOnTable.GetComponent<SpriteRenderer>().sprite = Chosen_Fish.getSprite();
             FishOnTable.transform.position = this.gameObject.transform.position;
             FishOnTable.transform.rotation = this.gameObject.transform.rotation;
+            FishOnTable.GetComponent<FishOnBoat_Script>().SetFishInformation(Chosen_Fish);
         }
     }
 
