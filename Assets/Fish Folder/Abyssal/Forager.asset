@@ -15,4 +15,4 @@ MonoBehaviour:
   fish_name: Forager
   fish_description: Description not set
   fish_sprite: {fileID: 0}
-  _fishLevel: 0
+  _fishLevel: 3

@@ -26,6 +26,11 @@ public class PlayerMove_Script : MonoBehaviour
     KeyCode interactKey = KeyCode.E;
     public bool interactLock = false;
 
+    [Header("Holding")]
+    [SerializeField] private float holdTimer = 0;
+    [SerializeField] private bool isHolding;
+    [SerializeField] private float holdDuration;
+
     private void Awake()
     {
         Instance = this;
@@ -64,6 +69,11 @@ public class PlayerMove_Script : MonoBehaviour
         if (Input.GetKey(rightKey))
         {
             moveX += 1f;
+        }
+
+        if(isHolding)
+        {
+            holdTimer += Time.deltaTime;
         }
 
         if (Input.GetKey(interactKey) && !interactLock)
@@ -105,17 +115,31 @@ public class PlayerMove_Script : MonoBehaviour
 
         if (_PlayerInteract_Script.GetIInstance() != null)
         {
+
+            if(_PlayerInteract_Script.GetIInstance().isLengthyInteract())
+            {
+
+                while (isHolding)
+                {
+                    holdTimer += Time.deltaTime;
+                }
+
+
+            }
             _PlayerInteract_Script.GetIInstance().InteractLogic();
         }
 
 
-        yield return new WaitForSeconds(0.1f);
+        yield return new WaitForSeconds(0.3f);
 
         interactLock = false;
 
-
     }
 
+    public float GetHoldTimer()
+    {
+        return holdTimer;
+    }
 
 
 }

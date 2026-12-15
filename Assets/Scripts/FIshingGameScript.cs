@@ -116,7 +116,7 @@ public class FishingGameScript : MonoBehaviour
         if (epi_base > 0f)
         {
             meso_total += Mathf.Round(epi_base * 0.50f);
-            epi_total = Mathf.Round(epi_base * 0.80f);
+            epi_total = Mathf.Round(epi_base * 0.70f);
         }
 
         SetFishingPool(epi_total, meso_total, bathy_total, abyssal_total, 0f);

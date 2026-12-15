@@ -66,4 +66,20 @@ public class Bucket_Script : MonoBehaviour, IInteractable
             return true;
         }
     }
+
+
+    public bool HasHoverText() { return true; }
+
+    public string HoverText()
+    {
+        int mulchNum = 0;
+
+        if(_Mulch_Script.GetPoolTotal() != 0)
+        {
+            mulchNum = _Mulch_Script.GetPoolTotal();
+        }
+
+
+            return mulchNum.ToString() + "/3";
+    }
 }

@@ -29,11 +29,16 @@ public class FishSpawn_Script : MonoBehaviour
         if (!Check_IfFishOnTable())
         {
             FishOnTable = Instantiate(Fish_Prefab);
+            FishOnTable.SetActive(false);
+            FishOnTable.GetComponent<FishOnBoat_Script>().SetFishInformation(Chosen_Fish);
+            FishOnTable.GetComponent<FishOnBoat_Script>().SetVideoClip();
             FishOnTable.name = Chosen_Fish.getName() + " [Boat]";
-            FishOnTable.GetComponent<SpriteRenderer>().sprite = Chosen_Fish.getSprite();
             FishOnTable.transform.position = this.gameObject.transform.position;
             FishOnTable.transform.rotation = this.gameObject.transform.rotation;
-            FishOnTable.GetComponent<FishOnBoat_Script>().SetFishInformation(Chosen_Fish);
+
+            FishOnTable.SetActive(true);
+
+
         }
     }
 

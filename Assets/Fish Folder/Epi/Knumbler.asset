@@ -15,4 +15,5 @@ MonoBehaviour:
   fish_name: Knumbler
   fish_description: Description not set
   fish_sprite: {fileID: 21300000, guid: 2681b62c4d87dcd4f8cb9f95ba6ac29c, type: 3}
+  animClip: {fileID: 32900000, guid: 86005f27d338f0643a4878be804301b7, type: 3}
   _fishLevel: 0

@@ -18,8 +18,15 @@ public class OffBoat_Script : MonoBehaviour, IInteractable
         {
             if (_PlayerCarry_Script.GetHeldObject().CompareTag("Bucket"))
             {
+                //Dump mulch into ocean;
                 _Mulch_Script.EmptyMulch();
 
+            }
+            else if (_PlayerCarry_Script.GetHeldObject().CompareTag("Fish"))
+            {
+                //Release Fish into ocean
+                Destroy(_PlayerCarry_Script.GetHeldObject());
+                _PlayerCarry_Script.ClearCarryObject();
             }
         }
     }
@@ -28,6 +35,10 @@ public class OffBoat_Script : MonoBehaviour, IInteractable
         if (_PlayerCarry_Script.IsHoldingObject())
         {
             if (_PlayerCarry_Script.GetHeldObject().CompareTag("Bucket"))
+            {
+                return true;
+            }
+            else if(_PlayerCarry_Script.GetHeldObject().CompareTag("Fish"))
             {
                 return true;
             }

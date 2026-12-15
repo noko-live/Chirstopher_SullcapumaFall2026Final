@@ -1,15 +1,28 @@
 using UnityEngine;
+using UnityEngine.Video;
 
 public class FishOnBoat_Script : MonoBehaviour, IInteractable
 {
     PlayerInteract_Script _PlayerInteract_Script;
     PlayerCarry_Script _PlayerCarry_Script;
-    FishClass FishInfo;
+    [SerializeField] FishClass FishInfo;
+    [SerializeField] private VideoPlayer videoPlayer;
+    
+    void Awake()
+    {
+        videoPlayer = GetComponent<VideoPlayer>();
+    }
 
     void Start()
     {
         _PlayerCarry_Script = PlayerCarry_Script.Instance;
         _PlayerInteract_Script = PlayerInteract_Script.Instance;
+
+        if(FishInfo != null)
+        {
+            SetVideoClip();
+        }
+
     }
 
     public void InteractLogic()
@@ -20,6 +33,10 @@ public class FishOnBoat_Script : MonoBehaviour, IInteractable
     public void SetFishInformation(FishClass info)
     {
         FishInfo = info;
+    }
+    public void SetVideoClip()
+    {
+        videoPlayer.clip = FishInfo.getAnimClip();
     }
 
     public FishClass GetFishInfo()

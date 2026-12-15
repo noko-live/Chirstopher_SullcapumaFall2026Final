@@ -101,6 +101,10 @@ public class Mulch_Script : MonoBehaviour
         AddFishToMulch(fih);
     }
 
+    public int GetPoolTotal()
+    {
+        return Collection_Of_Mulch_Fish.Count;
+    }
 
 
 }

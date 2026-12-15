@@ -1,18 +1,27 @@
+using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class PlayerInteract_Script : MonoBehaviour
 {
     public static PlayerInteract_Script Instance;
 
 
-    public Camera playerCam;
-    public LayerMask interactable;
+    [SerializeField] private Camera playerCam;
+    [SerializeField] private LayerMask interactable;
     public Ray ray;
-    public GameObject pointer;
+    [SerializeField] private float camDistance = 3.0f;
 
-    public float camDistance = 3.0f;
+    [Header("Pointer")]
+    public GameObject pointer;
+    [SerializeField] TextMeshProUGUI pointerText;
 
     PlayerMove_Script playerMove;
+
+    [Header("Holding")]
+    [SerializeField] private float holdTimer;
+    [SerializeField] private bool isHolding;
+    [SerializeField] private float holdDuration;
 
     [SerializeField] private IInteractable interactableInstance;
 
@@ -26,6 +35,7 @@ public class PlayerInteract_Script : MonoBehaviour
     {
         playerMove = PlayerMove_Script.Instance;
     }
+
 
     void FixedUpdate()
     {
@@ -44,12 +54,19 @@ public class PlayerInteract_Script : MonoBehaviour
                 if (GetIInstance().CanInteract() == true)
                 {
                     pointer.SetActive(true);
+
+                    if(GetIInstance().HasHoverText() == true)
+                    {
+                        pointerText.text = GetIInstance().HoverText();
+                    }
+
                 }
             }
         }
         else
         {
             pointer.SetActive(false);
+            pointerText.text = "";
             ClearInstance();
         }
 
