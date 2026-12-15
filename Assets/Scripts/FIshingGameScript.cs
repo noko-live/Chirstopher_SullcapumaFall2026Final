@@ -97,22 +97,29 @@ public class FishingGameScript : MonoBehaviour
     public void CalculateFishPoolFromMulch(int epi, int meso, int bathy, int abyssal, int trench)
     {
         //Number is 33 because there is only 3 slots in the bucket
-        int epi_total = epi * 33;
-        int meso_total = meso * 33;
-        int bahty_total = bathy * 33;
-        int abyssal_total = abyssal * 33;
-        int trench_total = trench * 33;
+        float epi_base = epi * 33;
+        float meso_total = meso * 33;
+        float bathy_total = bathy * 33;
+        float abyssal_total = abyssal * 33;
 
-        trench_total =+ (int)Mathf.Round(abyssal_total / .25f);
-        abyssal_total =+ (int)Mathf.Round(bahty_total / .25f);
-        bahty_total =+ (int)Mathf.Round(meso_total / .25f);
-        meso_total =+ (int)Mathf.Round(epi_total / .25f);
+        if (bathy_total > 0f)
+        {
+            abyssal_total += Mathf.Round(bathy_total * 0.25f);
+        }
 
+        if (meso_total > 0f)
+        {
+            bathy_total += Mathf.Round(meso_total * 0.25f);
+        }
 
+        float epi_total = 0f;
+        if (epi_base > 0f)
+        {
+            meso_total += Mathf.Round(epi_base * 0.50f);
+            epi_total = Mathf.Round(epi_base * 0.80f);
+        }
 
-
-
-
+        SetFishingPool(epi_total, meso_total, bathy_total, abyssal_total, 0f);
     }
 
 
