@@ -19,10 +19,11 @@ public class OffBoat_Script : MonoBehaviour, IInteractable
             if (_PlayerCarry_Script.GetHeldObject().CompareTag("Bucket"))
             {
                 //Dump mulch into ocean;
+                Debug.Log("Mulch Dumped");
                 _Mulch_Script.EmptyMulch();
 
             }
-            else if (_PlayerCarry_Script.GetHeldObject().CompareTag("Fish"))
+                else if (_PlayerCarry_Script.GetHeldObject().CompareTag("Fish"))
             {
                 //Release Fish into ocean
                 Destroy(_PlayerCarry_Script.GetHeldObject());
@@ -36,7 +37,14 @@ public class OffBoat_Script : MonoBehaviour, IInteractable
         {
             if (_PlayerCarry_Script.GetHeldObject().CompareTag("Bucket"))
             {
-                return true;
+                if (_Mulch_Script.GetPoolTotal() >= 3)
+                {
+                    return true;
+                }
+                else
+                {
+                    return false;
+                }
             }
             else if(_PlayerCarry_Script.GetHeldObject().CompareTag("Fish"))
             {
@@ -52,5 +60,86 @@ public class OffBoat_Script : MonoBehaviour, IInteractable
             return false;
         }
     }
+
+    public bool HasHoverText()
+    {
+        if (CanInteract())
+        {
+            if(_PlayerCarry_Script.IsHoldingObject())
+            {
+                if (_PlayerCarry_Script.GetHeldObject().CompareTag("Bucket"))
+                {
+                    if (_Mulch_Script.GetPoolTotal() >= 3)
+                    {
+                        return true;
+                    }
+                    else
+                    {
+                        return false;
+                    }
+                }
+                else if (_PlayerCarry_Script.GetHeldObject().CompareTag("Fish"))
+                {
+                    return true;
+                }
+            }
+            else
+            {
+                return false;
+            }    
+        }
+        {
+            return false;
+
+        }
+    }
+    public string HoverText()
+    {
+        if (_PlayerCarry_Script.IsHoldingObject())
+        {
+            if (_PlayerCarry_Script.GetHeldObject().CompareTag("Bucket"))
+            {
+                if (_Mulch_Script.GetPoolTotal() >= 3)
+                {
+                    return "Dump Mulch [Hold]";
+                }
+                else
+                {
+                    return "Not enough Mulch";
+                }
+            }
+            else if (_PlayerCarry_Script.GetHeldObject().CompareTag("Fish"))
+            {
+                return "Release Fish";
+            }
+            else
+            {
+                return "";
+            }
+        }
+        else
+        {
+            return "";
+        }
+       
+    }
+    public bool isHoldInteract()
+    {
+        if (_PlayerCarry_Script.IsHoldingObject())
+        {
+            if (_PlayerCarry_Script.GetHeldObject().CompareTag("Bucket"))
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+
+            }
+        }
+        else return false;
+    }
+
+    public float getHoldDuration() { return 5f; }
 
 }

@@ -2,7 +2,7 @@ using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.Video;
 
-[CreateAssetMenu(fileName = "Fish Name Here ",menuName = "Fish Object")]
+[CreateAssetMenu(fileName = "Fish Name Here ", menuName = "Fish Object")]
 [System.Serializable]
 public class FishClass : ScriptableObject
 {
@@ -12,6 +12,8 @@ public class FishClass : ScriptableObject
 
     public Sprite fish_sprite;
     public VideoClip animClip;
+    public bool isAnimated;
+    public Texture2D fish_texture2D;
 
     //Catching info
     float chance_to_catch = 0f;
@@ -42,6 +44,8 @@ public class FishClass : ScriptableObject
     public Sprite getSprite() { return fish_sprite; }
     public fishLevel getFishLevel() { return _fishLevel; }
     public VideoClip getAnimClip() { return animClip; }
+    public bool getIsAnimated() { return isAnimated; }
+    public Texture2D getTexture2D() {return fish_texture2D;}
 
     #endregion
 

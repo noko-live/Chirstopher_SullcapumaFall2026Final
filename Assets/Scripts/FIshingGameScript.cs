@@ -6,6 +6,7 @@ public class FishingGameScript : MonoBehaviour
 {
     public static FishingGameScript Instance;
     AudioManager_Script _AudioManager_Script;
+    FishSpawn_Script _FishSpawn_Script;
 
     public List<FishClass> Epi_Fish;
     public List<FishClass> Meso_Fish;
@@ -27,6 +28,9 @@ public class FishingGameScript : MonoBehaviour
     private void Start()
     {
         _AudioManager_Script = AudioManager_Script.Instance;
+        _FishSpawn_Script = FishSpawn_Script.Instance;
+
+
         Set_Level0_FishPool();
     }
 
@@ -72,8 +76,10 @@ public class FishingGameScript : MonoBehaviour
 
         if(!cancelSearch)
         {
+            //Fish Succesfully Caught
             Current_Catch = GetRandomFishFromPool();
             _AudioManager_Script.PlayBellSound();
+            _FishSpawn_Script.SpawnFish(Current_Catch);
         }
         else
         {
@@ -88,9 +94,9 @@ public class FishingGameScript : MonoBehaviour
         {
             Debug.Log("Search Canceled");
             cancelSearch = true;
+            _AudioManager_Script.StopBellSounds();
         }
 
-        _AudioManager_Script.StopBellSounds();
 
     }
 

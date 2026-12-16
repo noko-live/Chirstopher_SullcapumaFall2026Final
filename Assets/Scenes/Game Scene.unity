@@ -1317,7 +1317,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 0
+  m_Type: 3
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -3201,6 +3201,10 @@ MonoBehaviour:
   playerSpeed: 3.5
   orientation: {fileID: 723120846}
   interactLock: 0
+  holdTimer: 0
+  isHolding: 0
+  canHold: 0
+  holdDuration: 0
 --- !u!114 &1418770181
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3218,8 +3222,11 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   camDistance: 3
-  pointer: {fileID: 424792410}
+  pointer: {fileID: 424792412}
   pointerText: {fileID: 1635066847}
+  holdTimer: 0
+  isHolding: 0
+  holdDuration: 0
 --- !u!114 &1418770182
 MonoBehaviour:
   m_ObjectHideFlags: 0

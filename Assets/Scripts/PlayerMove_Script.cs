@@ -29,6 +29,7 @@ public class PlayerMove_Script : MonoBehaviour
     [Header("Holding")]
     [SerializeField] private float holdTimer = 0;
     [SerializeField] private bool isHolding;
+    [SerializeField] private bool canHold;
     [SerializeField] private float holdDuration;
 
     private void Awake()
@@ -71,9 +72,26 @@ public class PlayerMove_Script : MonoBehaviour
             moveX += 1f;
         }
 
-        if(isHolding)
+
+        if (_PlayerInteract_Script.GetIInstance() != null)
         {
-            holdTimer += Time.deltaTime;
+
+            if (_PlayerInteract_Script.GetIInstance().isHoldInteract() && Input.GetKey(interactKey))
+            {
+                holdTimer += Time.deltaTime;
+
+                if (CheckHold())
+                {
+                    isHolding = true;
+                }
+            }
+        }
+
+
+        if (Input.GetKeyUp(interactKey))
+        {
+            isHolding = false;
+            holdTimer = 0f;
         }
 
         if (Input.GetKey(interactKey) && !interactLock)
@@ -116,17 +134,18 @@ public class PlayerMove_Script : MonoBehaviour
         if (_PlayerInteract_Script.GetIInstance() != null)
         {
 
-            if(_PlayerInteract_Script.GetIInstance().isLengthyInteract())
+            if (_PlayerInteract_Script.GetIInstance().isHoldInteract())
             {
-
-                while (isHolding)
+                if (holdTimer >= _PlayerInteract_Script.GetIInstance().getHoldDuration())
                 {
-                    holdTimer += Time.deltaTime;
+                    _PlayerInteract_Script.GetIInstance().InteractLogic();
                 }
-
-
             }
-            _PlayerInteract_Script.GetIInstance().InteractLogic();
+            else
+            {
+                _PlayerInteract_Script.GetIInstance().InteractLogic();
+            }
+
         }
 
 
@@ -136,6 +155,17 @@ public class PlayerMove_Script : MonoBehaviour
 
     }
 
+    public bool CheckHold()
+    {
+        if(holdTimer >= .5f)
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
+    }
     public float GetHoldTimer()
     {
         return holdTimer;

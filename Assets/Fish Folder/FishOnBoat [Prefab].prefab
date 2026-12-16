@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 5096690910529501565}
   - component: {fileID: 3943066372245974841}
   m_Layer: 6
-  m_Name: 'Fish On Boat [Prefab]'
+  m_Name: 'FishOnBoat [Prefab]'
   m_TagString: Fish
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -164,3 +164,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FishOnBoat_Script
   FishInfo: {fileID: 0}
   videoPlayer: {fileID: 0}
+  fishMaterial: {fileID: 2100000, guid: 5a470ddbee22d8e44bf7df61f4663cf4, type: 2}
+  fishRenderTexture: {fileID: 8400000, guid: 2b5a5aba31f1011498f969800d36172b, type: 2}

@@ -13,15 +13,11 @@ public class PlayerInteract_Script : MonoBehaviour
     [SerializeField] private float camDistance = 3.0f;
 
     [Header("Pointer")]
-    public GameObject pointer;
-    [SerializeField] TextMeshProUGUI pointerText;
+    [SerializeField] private Image pointer;
+    [SerializeField] private TextMeshProUGUI pointerText;
+    [SerializeField] private GameObject pointerGameObject;
 
     PlayerMove_Script playerMove;
-
-    [Header("Holding")]
-    [SerializeField] private float holdTimer;
-    [SerializeField] private bool isHolding;
-    [SerializeField] private float holdDuration;
 
     [SerializeField] private IInteractable interactableInstance;
 
@@ -53,11 +49,19 @@ public class PlayerInteract_Script : MonoBehaviour
             {
                 if (GetIInstance().CanInteract() == true)
                 {
-                    pointer.SetActive(true);
+                    pointerGameObject.SetActive(true);
 
-                    if(GetIInstance().HasHoverText() == true)
+                    if (GetIInstance().HasHoverText() == true)
                     {
                         pointerText.text = GetIInstance().HoverText();
+                    }
+
+                    if(GetIInstance().isHoldInteract())
+                    {
+                        if (playerMove.CheckHold())
+                        {
+                            pointer.fillAmount = playerMove.GetHoldTimer() / GetIInstance().getHoldDuration();
+                        }
                     }
 
                 }
@@ -65,7 +69,8 @@ public class PlayerInteract_Script : MonoBehaviour
         }
         else
         {
-            pointer.SetActive(false);
+            pointerGameObject.SetActive(false);
+            pointer.fillAmount = 1f;
             pointerText.text = "";
             ClearInstance();
         }

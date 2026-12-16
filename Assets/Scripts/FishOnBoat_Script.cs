@@ -7,6 +7,8 @@ public class FishOnBoat_Script : MonoBehaviour, IInteractable
     PlayerCarry_Script _PlayerCarry_Script;
     [SerializeField] FishClass FishInfo;
     [SerializeField] private VideoPlayer videoPlayer;
+    [SerializeField] private Material fishMaterial;
+    [SerializeField] private RenderTexture fishRenderTexture;
     
     void Awake()
     {
@@ -18,10 +20,6 @@ public class FishOnBoat_Script : MonoBehaviour, IInteractable
         _PlayerCarry_Script = PlayerCarry_Script.Instance;
         _PlayerInteract_Script = PlayerInteract_Script.Instance;
 
-        if(FishInfo != null)
-        {
-            SetVideoClip();
-        }
 
     }
 
@@ -37,6 +35,16 @@ public class FishOnBoat_Script : MonoBehaviour, IInteractable
     public void SetVideoClip()
     {
         videoPlayer.clip = FishInfo.getAnimClip();
+    }
+
+    public void SetRenderTexture()
+    {
+        fishMaterial.mainTexture = fishRenderTexture;
+    }
+
+    public void SetTexture2D()
+    {
+        fishMaterial.mainTexture = FishInfo.getTexture2D();
     }
 
     public FishClass GetFishInfo()

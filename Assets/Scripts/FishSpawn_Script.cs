@@ -3,8 +3,12 @@ using UnityEngine;
 public class FishSpawn_Script : MonoBehaviour
 {
     public static FishSpawn_Script Instance;
-    public GameObject Fish_Prefab;
-    public GameObject FishOnTable;
+    [SerializeField] private GameObject Fish_VideoClip_Prefab;
+    [SerializeField] private GameObject Fish_Sprite_Prefab;
+
+    [SerializeField] private GameObject FishOnTable;
+
+    [SerializeField] private Transform PreLoadPosition;
 
 
     private void Awake()
@@ -28,20 +32,32 @@ public class FishSpawn_Script : MonoBehaviour
     {
         if (!Check_IfFishOnTable())
         {
-            FishOnTable = Instantiate(Fish_Prefab);
-            FishOnTable.SetActive(false);
+            FishOnTable = Instantiate(Fish_VideoClip_Prefab);
             FishOnTable.GetComponent<FishOnBoat_Script>().SetFishInformation(Chosen_Fish);
-            FishOnTable.GetComponent<FishOnBoat_Script>().SetVideoClip();
+
+
+            if (Chosen_Fish.getIsAnimated())
+            {
+                FishOnTable.GetComponent<FishOnBoat_Script>().SetRenderTexture();
+                FishOnTable.GetComponent<FishOnBoat_Script>().SetVideoClip();
+            }
+            else
+            {
+                FishOnTable.GetComponent<FishOnBoat_Script>().SetTexture2D();
+            }
+
             FishOnTable.name = Chosen_Fish.getName() + " [Boat]";
-            FishOnTable.transform.position = this.gameObject.transform.position;
-            FishOnTable.transform.rotation = this.gameObject.transform.rotation;
-
-            FishOnTable.SetActive(true);
-
+            FishOnTable.transform.position = PreLoadPosition.transform.position;
+            FishOnTable.transform.rotation = PreLoadPosition.transform.rotation;
 
         }
     }
 
+    public void ShowFish()
+    {
+        FishOnTable.transform.position = this.gameObject.transform.position;
+        FishOnTable.transform.rotation = this.gameObject.transform.rotation;
+    }
 
 
 }
