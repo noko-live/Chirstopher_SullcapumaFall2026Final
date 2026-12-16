@@ -2,10 +2,14 @@ using UnityEngine;
 
 public class FishTrapScript : MonoBehaviour, IInteractable
 {
+    public static FishTrapScript Instance;
+
     PlayerCarry_Script _PlayerCarry_Script;
     FishingGameScript _FishingGameScript;
     FishSpawn_Script _FishSpawnScript;
     AudioManager_Script _AudioManager_Script;
+    BoatCrane_SoundsScript _BoatCrane_SoundsScript;
+
 
     void Start()
     {
@@ -13,6 +17,7 @@ public class FishTrapScript : MonoBehaviour, IInteractable
         _FishingGameScript = FishingGameScript.Instance;
         _FishSpawnScript = FishSpawn_Script.Instance;
         _AudioManager_Script = AudioManager_Script.Instance;
+        _BoatCrane_SoundsScript = BoatCrane_SoundsScript.Instance;
     }
 
     public void InteractLogic()
@@ -22,6 +27,8 @@ public class FishTrapScript : MonoBehaviour, IInteractable
             {
                 _AudioManager_Script.StopBellSounds();
                 _FishSpawnScript.ShowFish();
+                _BoatCrane_SoundsScript.StopClipAtObject(this.gameObject);
+
                 _FishingGameScript.ClearCurrentCatch();
             }
     }

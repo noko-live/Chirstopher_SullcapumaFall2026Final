@@ -7,8 +7,13 @@ public class FishSpawn_Script : MonoBehaviour
     [SerializeField] private GameObject Fish_Sprite_Prefab;
 
     [SerializeField] private GameObject FishOnTable;
-
     [SerializeField] private Transform PreLoadPosition;
+
+
+    [Header("Audio")]
+    [SerializeField] private AudioClip FishEnterSound;
+    [SerializeField] private AudioSource FishSpawnAudioSource;
+
 
 
     private void Awake()
@@ -55,9 +60,22 @@ public class FishSpawn_Script : MonoBehaviour
 
     public void ShowFish()
     {
+
         FishOnTable.transform.position = this.gameObject.transform.position;
         FishOnTable.transform.rotation = this.gameObject.transform.rotation;
+
+        PlaySoundEffect(FishSpawnAudioSource, .3f, FishEnterSound);
     }
 
+
+    public void PlaySoundEffect(AudioSource audioSouce, float vol, AudioClip clip)
+    {
+        if (clip != null)
+        {
+            audioSouce.spatialBlend = 1f;
+            audioSouce.volume = vol;
+            audioSouce.PlayOneShot(clip);
+        }
+    }
 
 }

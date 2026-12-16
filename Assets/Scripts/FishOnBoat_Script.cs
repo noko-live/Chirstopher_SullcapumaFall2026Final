@@ -9,7 +9,12 @@ public class FishOnBoat_Script : MonoBehaviour, IInteractable
     [SerializeField] private VideoPlayer videoPlayer;
     [SerializeField] private Material fishMaterial;
     [SerializeField] private RenderTexture fishRenderTexture;
-    
+
+    [Header("Audio")]
+    [SerializeField] private AudioClip FishPickupSound;
+    [SerializeField] private AudioSource FishOnBoatAudioSource;
+
+
     void Awake()
     {
         videoPlayer = GetComponent<VideoPlayer>();
@@ -19,12 +24,13 @@ public class FishOnBoat_Script : MonoBehaviour, IInteractable
     {
         _PlayerCarry_Script = PlayerCarry_Script.Instance;
         _PlayerInteract_Script = PlayerInteract_Script.Instance;
-
+        FishOnBoatAudioSource = GetComponent<AudioSource>();
 
     }
 
     public void InteractLogic()
     {
+        PlaySoundEffect(FishOnBoatAudioSource, .3f, FishPickupSound);
         _PlayerCarry_Script.CarryObject(gameObject);
     }
 
@@ -51,4 +57,15 @@ public class FishOnBoat_Script : MonoBehaviour, IInteractable
     {
         return FishInfo;
     }
+
+    public void PlaySoundEffect(AudioSource audioSouce, float vol, AudioClip clip)
+    {
+        if (clip != null)
+        {
+            audioSouce.spatialBlend = 1f;
+            audioSouce.volume = vol;
+            audioSouce.PlayOneShot(clip);
+        }
+    }
+
 }

@@ -13,15 +13,19 @@ public class CraneButton_Script : MonoBehaviour, IInteractable
 
     public Animator CraneAnimator;
     FishingGameScript _FishingGameScript;
+    BoatCrane_SoundsScript _BoatCrane_SoundsScript;
 
     void Start()
     {
         _FishingGameScript = FishingGameScript.Instance;
+        _BoatCrane_SoundsScript = BoatCrane_SoundsScript.Instance;
     }
 
 
     public void InteractLogic()
     {
+        _BoatCrane_SoundsScript.Play_ButtonPress();
+
         switch (_buttonType)
         {
             case ButtonType.Hook_Return:

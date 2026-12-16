@@ -6,6 +6,9 @@ public class GhostPlacement_Script : MonoBehaviour,IInteractable
     [SerializeField] private GameObject ReferenceObject;
     [SerializeField] private Vector3 PlacePos;
     [SerializeField] private Quaternion PlaceRot;
+    [SerializeField] private AudioClip placeSoundEffect;
+    [SerializeField] private AudioSource refobjAudioSource;
+
 
 
 
@@ -43,6 +46,8 @@ public class GhostPlacement_Script : MonoBehaviour,IInteractable
         {
             _PlayerCarry_Script.GetHeldObject().transform.position = PlacePos;
             _PlayerCarry_Script.GetHeldObject().transform.rotation = PlaceRot;
+            PlaySoundEffect(refobjAudioSource, .2f,placeSoundEffect);
+
             Hide();
             _PlayerCarry_Script.ClearCarryObject();
 
@@ -59,6 +64,16 @@ public class GhostPlacement_Script : MonoBehaviour,IInteractable
         else
         {
             return false;
+        }
+    }
+
+    void PlaySoundEffect(AudioSource audioSouce,float vol,AudioClip clip)
+    {
+        if(clip != null)
+        {
+            audioSouce.spatialBlend = 1f;
+            audioSouce.volume = vol;
+            audioSouce.PlayOneShot(clip);
         }
     }
 }

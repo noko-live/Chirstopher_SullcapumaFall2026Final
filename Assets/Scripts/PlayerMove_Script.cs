@@ -32,6 +32,12 @@ public class PlayerMove_Script : MonoBehaviour
     [SerializeField] private bool canHold;
     [SerializeField] private float holdDuration;
 
+    [Header("Audio")]
+    [SerializeField] private AudioSource PlayerWalk_AudioSource;
+    [SerializeField] private List<AudioClip> Footsteps;
+    [SerializeField] private bool isWalking;
+    [SerializeField] private Animator PlayerWalkAnimator;
+
     private void Awake()
     {
         Instance = this;
@@ -48,6 +54,7 @@ public class PlayerMove_Script : MonoBehaviour
         {
             _PlayerCarry_Script = PlayerCarry_Script.Instance; 
         }
+
     }
 
     void Update()
@@ -71,6 +78,19 @@ public class PlayerMove_Script : MonoBehaviour
         {
             moveX += 1f;
         }
+
+        if(Input.GetKey(forwardKey)|| Input.GetKey(backKey) || Input.GetKey(leftKey) || Input.GetKey(rightKey))
+        {
+            isWalking = true;
+            PlayerWalkAnimator.SetBool("IsWalking", true);
+            
+        }
+        else
+        {
+            isWalking = true;
+            PlayerWalkAnimator.SetBool("IsWalking", false);
+        }
+
 
 
         if (_PlayerInteract_Script.GetIInstance() != null)
@@ -138,6 +158,7 @@ public class PlayerMove_Script : MonoBehaviour
             {
                 if (holdTimer >= _PlayerInteract_Script.GetIInstance().getHoldDuration())
                 {
+                    isHolding = false;
                     _PlayerInteract_Script.GetIInstance().InteractLogic();
                 }
             }
@@ -171,5 +192,22 @@ public class PlayerMove_Script : MonoBehaviour
         return holdTimer;
     }
 
+    public void PlaySoundEffect(AudioSource audioSouce, float vol, AudioClip clip)
+    {
+        if (clip != null)
+        {
+            audioSouce.spatialBlend = 1f;
+            audioSouce.volume = vol;
+            audioSouce.PlayOneShot(clip);
+        }
 
+    }
+
+    public void PlayFootStep()
+    {
+        PlayerWalk_AudioSource.spatialBlend = 1f;
+        PlayerWalk_AudioSource.volume = .1f;
+        PlayerWalk_AudioSource.PlayOneShot(Footsteps[Random.Range(0,Footsteps.Count)]);
+
+    }
 }

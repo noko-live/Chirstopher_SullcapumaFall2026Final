@@ -2,9 +2,20 @@ using UnityEngine;
 
 public class Bucket_Script : MonoBehaviour, IInteractable
 {
+    public static Bucket_Script Instance;
+
     PlayerCarry_Script _PlayerCarry_Script;
     [SerializeField] private GhostPlacement_Script bucketGhost;
     Mulch_Script _Mulch_Script;
+    [SerializeField] private AudioSource BucketAudioSource;
+    [SerializeField] private AudioClip BucketSound;
+    [SerializeField] private AudioClip mulchSound;
+
+
+    void Awake()
+    {
+        Instance = this;
+    }
 
     void Start()
     {
@@ -31,6 +42,7 @@ public class Bucket_Script : MonoBehaviour, IInteractable
                 if (_PlayerCarry_Script.GetHeldObject().CompareTag("Fish"))
                 {
                     _Mulch_Script.AddFishToMulch(_PlayerCarry_Script.GetHeldObject().GetComponent<FishOnBoat_Script>().GetFishInfo());
+                    PlaySoundEffect(BucketAudioSource, .3f, mulchSound);
                     Destroy(_PlayerCarry_Script.GetHeldObject());
                     _PlayerCarry_Script.ClearCarryObject();
 
@@ -39,6 +51,7 @@ public class Bucket_Script : MonoBehaviour, IInteractable
             else
             {
                 _PlayerCarry_Script.CarryObject(gameObject);
+                PlaySoundEffect(BucketAudioSource, .3f, BucketSound);
                 bucketGhost.Show();
             }
 
@@ -82,4 +95,21 @@ public class Bucket_Script : MonoBehaviour, IInteractable
 
             return mulchNum.ToString() + "/3";
     }
+
+
+    public void PlaySoundEffect(AudioSource audioSouce, float vol, AudioClip clip)
+    {
+        if (clip != null)
+        {
+            audioSouce.spatialBlend = 1f;
+            audioSouce.volume = vol;
+            audioSouce.PlayOneShot(clip);
+        }
+    }
+
+    public void PlayMulchSound()
+    {
+        PlaySoundEffect(BucketAudioSource, .3f, mulchSound);
+    }
+
 }

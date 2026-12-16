@@ -8,10 +8,13 @@ public class Lantern_Script : MonoBehaviour, IInteractable
     [SerializeField] private Material lanternMat;
 
     [SerializeField] private List<Material> materials;
-
-
     public Light objectLight;
     public MeshRenderer meshRenderer;
+
+    [Header("Audio")]
+    [SerializeField] private AudioSource LanternAudioSource;
+    [SerializeField] private AudioClip LightSwitch_Sound;
+
 
     enum lightStatus
     {
@@ -23,8 +26,8 @@ public class Lantern_Script : MonoBehaviour, IInteractable
 
     private void Awake()
     {
-       objectLight = GetComponent<Light>();
-       meshRenderer = GetComponent<MeshRenderer>();
+        objectLight = GetComponent<Light>();
+        meshRenderer = GetComponent<MeshRenderer>();
 
 
         meshRenderer.GetMaterials(materials);
@@ -32,7 +35,8 @@ public class Lantern_Script : MonoBehaviour, IInteractable
 
     public void InteractLogic()
     {
-        switch(_lightStatus)
+        PlaySoundEffect(LanternAudioSource, .18f, LightSwitch_Sound);
+        switch (_lightStatus)
         {
             case lightStatus.On:
                 TurnLightOff();
@@ -66,5 +70,16 @@ public class Lantern_Script : MonoBehaviour, IInteractable
         objectLight.enabled = false;
         _lightStatus = lightStatus.Off;
         meshRenderer.SetMaterials(materials);
+    }
+
+    public void PlaySoundEffect(AudioSource audioSouce, float vol, AudioClip clip)
+    {
+        if (clip != null)
+        {
+            audioSouce.spatialBlend = 1f;
+            audioSouce.volume = vol;
+            audioSouce.PlayOneShot(clip);
+        }
+
     }
 }
