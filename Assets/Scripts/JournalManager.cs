@@ -4,7 +4,6 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using static UnityEditorInternal.ReorderableList;
 
 public class JournalManager : MonoBehaviour
 {
@@ -53,9 +52,10 @@ public class JournalManager : MonoBehaviour
 
     private void Start()
     {
-        CloseJournal();
         JournalBack.sprite = PlayerJournral_Library[0];
-        CheckButtons();
+        CloseJournal();
+        OpenJournal();
+
     }
 
 

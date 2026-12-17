@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class DrawViewController : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler {
     //This is the data model used to store our draw settings
@@ -85,12 +86,12 @@ public class DrawViewController : MonoBehaviour, IBeginDragHandler, IDragHandler
         bool isControlHeldDown = Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl);
         bool isZHeldDown = Input.GetKeyDown(KeyCode.Z);
         if (isControlHeldDown && isZHeldDown) {
-            if (Input.GetKey(KeyCode.LeftShift) && 
-                drawViewModel.CanRedo()) {
-                currentColors = drawViewModel.Redo(drawTexture.GetPixels32());
+            if (Input.GetKey(KeyCode.LeftShift) &&
+                drawSettings.CanRedo()) {
+                currentColors = drawSettings.Redo(drawTexture.GetPixels32());
                 ApplyCurrentColors();
-            } else if (drawViewModel.CanUndo()) {
-                currentColors = drawViewModel.Undo(drawTexture.GetPixels32());
+            } else if (drawSettings.CanUndo()) {
+                currentColors = drawSettings.Undo(drawTexture.GetPixels32());
                 ApplyCurrentColors();
             }
         }
