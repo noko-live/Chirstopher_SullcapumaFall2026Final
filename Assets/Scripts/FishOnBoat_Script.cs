@@ -15,8 +15,11 @@ public class FishOnBoat_Script : MonoBehaviour, IInteractable
     [SerializeField] private RenderTexture fishRenderTexture;
 
     [Header("Audio")]
+    [SerializeField] private AudioClip BottlePickup_Sound;
     [SerializeField] private AudioClip FishPickupSound;
     [SerializeField] private AudioSource FishOnBoatAudioSource;
+    [SerializeField] private AudioSource Player_AudioSource;
+
 
 
     void Awake()

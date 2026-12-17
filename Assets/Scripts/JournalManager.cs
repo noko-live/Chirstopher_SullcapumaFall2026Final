@@ -11,17 +11,19 @@ public class JournalManager : MonoBehaviour
 
     public static JournalManager Instance;
 
+    [Header("Variables")]
     [SerializeField] private GameObject Journal_Canvas;
     [SerializeField] private Image JournalBack;
     [SerializeField] private Image DrawingImage;
     [SerializeField] private bool isJournalOpen = false;
     [SerializeField] private GameObject backgroundDim;
-    [SerializeField] private List<Sprite> Pages_Library;
-    [SerializeField] private List<Sprite> PlayerJournral_Library;
-
     [SerializeField] private int currentPageNum = 0;
     [SerializeField] private GameObject journalObject;
 
+    [Header("Page Libraries")]
+    [SerializeField] private List<Sprite> Pages_Library;
+    [SerializeField] private List<Sprite> PlayerJournral_Library;
+    [SerializeField] private List<Sprite> DrawablePages;
 
     [Header("Buttons")]
     [SerializeField] private GameObject ForwardButton;
@@ -30,9 +32,17 @@ public class JournalManager : MonoBehaviour
     [Header("Animator Parameters")]
     [SerializeField] private float timeToMove = 0.3f;
     [SerializeField] private float outOfScreen = -800f;
-    private float defaultPosition;
-    private Coroutine journalMove_Routine;
+    float defaultPosition;
+    Coroutine journalMove_Routine;
     bool isActive = false;
+
+    [Header("Sound Effects")]
+    [SerializeField] private AudioSource Player_AudioSource;
+    [SerializeField] private AudioClip GrabPage_Sound;
+    [SerializeField] private AudioClip TurnPage_Sound;
+    [SerializeField] private AudioClip OpenJournal_Sound;
+    [SerializeField] private AudioClip CloseJournal_Sound;
+
 
 
     private void Awake()
@@ -51,6 +61,8 @@ public class JournalManager : MonoBehaviour
 
     public void OpenJournal()
     {
+        PlaySoundEffect(Player_AudioSource, 0.2f, OpenJournal_Sound);
+
         ForwardButton.SetActive(false);
         BackButton.SetActive(false);
 
@@ -67,6 +79,8 @@ public class JournalManager : MonoBehaviour
 
     public void CloseJournal()
     {
+        PlaySoundEffect(Player_AudioSource, 0.2f, CloseJournal_Sound);
+
         ForwardButton.SetActive(false);
         BackButton.SetActive(false);
 
@@ -86,19 +100,24 @@ public class JournalManager : MonoBehaviour
     {
         if (currentPageNum < PlayerJournral_Library.Count - 1)
         {
+            PlaySoundEffect(Player_AudioSource, 0.2f, TurnPage_Sound);
             currentPageNum++;
             JournalBack.sprite = PlayerJournral_Library[currentPageNum];
             CheckButtons();
+            CheckDrawable();
         }
     }
 
     public void PreviousPage()
     {
+
         if (currentPageNum > 0)
         {
+            PlaySoundEffect(Player_AudioSource, 0.2f, TurnPage_Sound);
             currentPageNum--;
             JournalBack.sprite = PlayerJournral_Library[currentPageNum];
             CheckButtons();
+            CheckDrawable();
         }
     }
 
@@ -119,7 +138,25 @@ public class JournalManager : MonoBehaviour
 
     public void GetNewRandomPage()
     {
-        PlayerJournral_Library.Add(Pages_Library[Random.Range(0, Pages_Library.Count)]);
+        List<Sprite> Pages_NotFound = new List<Sprite>();
+
+        for(int i = 0; i<Pages_Library.Count;i++)
+        {
+            Sprite tempPage = Pages_Library[i];
+            if(!PlayerJournral_Library.Contains(tempPage))
+            {
+                Pages_NotFound.Add(tempPage);
+            }
+        }
+
+        if(Pages_NotFound.Count == 0)
+        {
+            return;
+        }
+
+        PlaySoundEffect(Player_AudioSource, .3f, GrabPage_Sound);
+        Sprite newPage = Pages_Library[Random.Range(0, Pages_NotFound.Count)];
+        PlayerJournral_Library.Add(newPage);
     }
 
     void HandleJournalMove()
@@ -175,12 +212,30 @@ public class JournalManager : MonoBehaviour
 
         journalMove_Routine = null;
 
-        
 
         yield return new WaitForSeconds(0f);
 
 
     }
 
+    void CheckDrawable()
+    {
+        if(DrawablePages.Contains(PlayerJournral_Library[currentPageNum]))
+        {
+            DrawingImage.gameObject.SetActive(true);
+        }
+        else
+        {
+            DrawingImage.gameObject.SetActive(false);
+        }
+    }
+    public void PlaySoundEffect(AudioSource audioSouce, float vol, AudioClip clip)
+    {
+        if (clip != null)
+        {
+            audioSouce.volume = vol;
+            audioSouce.PlayOneShot(clip);
+        }
+    }
 
 }

@@ -108,7 +108,7 @@ public class FishingGameScript : MonoBehaviour
         float meso_total = meso * 33;
         float bathy_total = bathy * 33;
         float abyssal_total = abyssal * 33;
-        float misc_total = 20f;
+        float misc_total = 25f;
 
 
         if (bathy_total > 0f)
