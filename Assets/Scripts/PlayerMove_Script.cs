@@ -22,9 +22,12 @@ public class PlayerMove_Script : MonoBehaviour
     KeyCode backKey = KeyCode.S;
     KeyCode leftKey = KeyCode.A;
     KeyCode rightKey = KeyCode.D;
+    KeyCode journalKey = KeyCode.J;
+
 
     KeyCode interactKey = KeyCode.E;
     public bool interactLock = false;
+    public bool journalLock = false;
 
     [Header("Holding")]
     [SerializeField] private float holdTimer = 0;
@@ -38,12 +41,14 @@ public class PlayerMove_Script : MonoBehaviour
     [SerializeField] private bool isWalking;
     [SerializeField] private Animator PlayerWalkAnimator;
 
+    [Header("Journal")]
+    [SerializeField] private JournalManager _JournalManager;
+
     private void Awake()
     {
         Instance = this;
 
         myRB = GetComponent<Rigidbody>();
-        //playerSpeed = basePlayerSpeed;
     }
 
     private void Start()
@@ -55,76 +60,87 @@ public class PlayerMove_Script : MonoBehaviour
             _PlayerCarry_Script = PlayerCarry_Script.Instance; 
         }
 
+        _JournalManager = JournalManager.Instance;
     }
 
     void Update()
     {
+        if(Input.GetKey(journalKey) && !journalLock)
+        {
+            journalLock = true;
+            StartCoroutine(JournalRoutine());
+        }
+
         float moveX = 0f;
         float moveZ = 0f;
 
-        if (Input.GetKey(forwardKey))
+        if (!_JournalManager.GetIsJournalOpen())
         {
-            moveZ += 1f;
-        }
-        if (Input.GetKey(backKey))
-        {
-            moveZ -= 1f;
-        }
-        if (Input.GetKey(leftKey))
-        {
-            moveX -= 1f;
-        }
-        if (Input.GetKey(rightKey))
-        {
-            moveX += 1f;
-        }
-
-        if(Input.GetKey(forwardKey)|| Input.GetKey(backKey) || Input.GetKey(leftKey) || Input.GetKey(rightKey))
-        {
-            isWalking = true;
-            PlayerWalkAnimator.SetBool("IsWalking", true);
-            
-        }
-        else
-        {
-            isWalking = true;
-            PlayerWalkAnimator.SetBool("IsWalking", false);
-        }
 
 
 
-        if (_PlayerInteract_Script.GetIInstance() != null)
-        {
-
-            if (_PlayerInteract_Script.GetIInstance().isHoldInteract() && Input.GetKey(interactKey))
+            if (Input.GetKey(forwardKey))
             {
-                holdTimer += Time.deltaTime;
+                moveZ += 1f;
+            }
+            if (Input.GetKey(backKey))
+            {
+                moveZ -= 1f;
+            }
+            if (Input.GetKey(leftKey))
+            {
+                moveX -= 1f;
+            }
+            if (Input.GetKey(rightKey))
+            {
+                moveX += 1f;
+            }
 
-                if (CheckHold())
+            if (Input.GetKey(forwardKey) || Input.GetKey(backKey) || Input.GetKey(leftKey) || Input.GetKey(rightKey))
+            {
+                isWalking = true;
+                PlayerWalkAnimator.SetBool("IsWalking", true);
+
+            }
+            else
+            {
+                isWalking = true;
+                PlayerWalkAnimator.SetBool("IsWalking", false);
+            }
+
+
+
+            if (_PlayerInteract_Script.GetIInstance() != null)
+            {
+
+                if (_PlayerInteract_Script.GetIInstance().isHoldInteract() && Input.GetKey(interactKey))
                 {
-                    isHolding = true;
+                    holdTimer += Time.deltaTime;
+
+                    if (CheckHold())
+                    {
+                        isHolding = true;
+                    }
                 }
             }
+
+
+            if (Input.GetKeyUp(interactKey))
+            {
+                isHolding = false;
+                holdTimer = 0f;
+            }
+
+            if (Input.GetKey(interactKey) && !interactLock)
+            {
+                interactLock = true;
+                StartCoroutine(Interact());
+            }
         }
-
-
-        if (Input.GetKeyUp(interactKey))
-        {
-            isHolding = false;
-            holdTimer = 0f;
-        }
-
-        if (Input.GetKey(interactKey) && !interactLock)
-        {
-            interactLock = true;
-            StartCoroutine(Interact());
-        }
-
 
         moveDirection = orientation.forward * moveZ + orientation.right * moveX;
 
         moveDirection = moveDirection.normalized;
-
     }
 
     private void FixedUpdate()
@@ -174,6 +190,24 @@ public class PlayerMove_Script : MonoBehaviour
 
         interactLock = false;
 
+    }
+
+    IEnumerator JournalRoutine()
+    {
+        if (_JournalManager.GetIsJournalOpen())
+        {
+            _JournalManager.CloseJournal();
+        }
+        else
+        {
+            _JournalManager.OpenJournal();
+        }
+
+
+
+        yield return new WaitForSeconds(0.3f);
+
+        journalLock = false;
     }
 
     public bool CheckHold()

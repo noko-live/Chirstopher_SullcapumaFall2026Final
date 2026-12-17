@@ -23,7 +23,8 @@ public class FishClass : ScriptableObject
         Meso,
         Bathy,
         Abyssal,
-        Trench
+        Trench,
+        Misc
     }
 
     public fishLevel _fishLevel = fishLevel.Epi;

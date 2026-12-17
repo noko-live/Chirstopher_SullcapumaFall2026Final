@@ -55,6 +55,13 @@ public class FishSpawn_Script : MonoBehaviour
             FishOnTable.transform.position = PreLoadPosition.transform.position;
             FishOnTable.transform.rotation = PreLoadPosition.transform.rotation;
 
+
+
+            if(Chosen_Fish.getFishLevel() == FishClass.fishLevel.Misc)
+            {
+                FishOnTable.transform.localScale *= .5f;
+            }
+
         }
     }
 

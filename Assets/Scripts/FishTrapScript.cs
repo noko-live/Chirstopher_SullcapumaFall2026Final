@@ -9,6 +9,8 @@ public class FishTrapScript : MonoBehaviour, IInteractable
     FishSpawn_Script _FishSpawnScript;
     AudioManager_Script _AudioManager_Script;
     BoatCrane_SoundsScript _BoatCrane_SoundsScript;
+    [SerializeField] private Animator BoatCrane_Animator;
+
 
 
     void Start()
@@ -22,7 +24,8 @@ public class FishTrapScript : MonoBehaviour, IInteractable
 
     public void InteractLogic()
     {
- 
+        if(CanInteract())
+        { 
             if (_FishingGameScript.GetCurrentCatch() != null)
             {
                 _AudioManager_Script.StopBellSounds();
@@ -31,13 +34,21 @@ public class FishTrapScript : MonoBehaviour, IInteractable
 
                 _FishingGameScript.ClearCurrentCatch();
             }
+        }
     }
 
     public bool CanInteract()
     {
         if(_FishingGameScript.GetCurrentCatch() != null)
         {
-            return true;
+            if(BoatCrane_Animator.GetBool("IsAboveBoat"))
+            { 
+                return true;
+            }
+            else
+            {
+                return false;
+            }
         }
         else
         {

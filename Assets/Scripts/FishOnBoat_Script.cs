@@ -1,3 +1,4 @@
+using System.Security.Cryptography.X509Certificates;
 using UnityEngine;
 using UnityEngine.Video;
 
@@ -5,6 +6,9 @@ public class FishOnBoat_Script : MonoBehaviour, IInteractable
 {
     PlayerInteract_Script _PlayerInteract_Script;
     PlayerCarry_Script _PlayerCarry_Script;
+    JournalManager _JournalManager;
+
+    [Header("Info")]
     [SerializeField] FishClass FishInfo;
     [SerializeField] private VideoPlayer videoPlayer;
     [SerializeField] private Material fishMaterial;
@@ -25,13 +29,22 @@ public class FishOnBoat_Script : MonoBehaviour, IInteractable
         _PlayerCarry_Script = PlayerCarry_Script.Instance;
         _PlayerInteract_Script = PlayerInteract_Script.Instance;
         FishOnBoatAudioSource = GetComponent<AudioSource>();
+        _JournalManager = JournalManager.Instance;
 
     }
 
     public void InteractLogic()
     {
-        PlaySoundEffect(FishOnBoatAudioSource, .3f, FishPickupSound);
-        _PlayerCarry_Script.CarryObject(gameObject);
+        if (FishInfo.getFishLevel() == FishClass.fishLevel.Misc)
+        {
+            _JournalManager.GetNewRandomPage();
+            Destroy(this.gameObject);
+        }
+        else
+        {
+            PlaySoundEffect(FishOnBoatAudioSource, .3f, FishPickupSound);
+            _PlayerCarry_Script.CarryObject(gameObject);
+        }
     }
 
     public void SetFishInformation(FishClass info)
@@ -68,4 +81,32 @@ public class FishOnBoat_Script : MonoBehaviour, IInteractable
         }
     }
 
+    public bool HasHoverText() 
+    { 
+        return true; 
+    }
+    public string HoverText() 
+    {
+        if (FishInfo.getFishLevel() == FishClass.fishLevel.Misc)
+        {
+            return "Open [Hold]";
+        }
+        else
+        {
+            return "";
+        }
+    }
+
+    public float getHoldDuration() { return 2f; }
+    public bool isHoldInteract()
+    {
+        if (FishInfo.getFishLevel() == FishClass.fishLevel.Misc)
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
+    }
 }

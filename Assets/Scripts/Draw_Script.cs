@@ -4,6 +4,7 @@ public class Draw_Script : MonoBehaviour
 {
     public Camera cameraObject;
     public GameObject brush;
+    public GameObject brushParent;
 
     LineRenderer currentLineRenderer;
 
@@ -40,6 +41,7 @@ public class Draw_Script : MonoBehaviour
     void CreateBrush()
     {
         GameObject brushInstance = Instantiate(brush);
+        brushInstance.transform.SetParent(brushParent.gameObject.transform);
         currentLineRenderer = brushInstance.GetComponent<LineRenderer>();
 
         Vector3 mousePos = cameraObject.ScreenToWorldPoint(Input.mousePosition);

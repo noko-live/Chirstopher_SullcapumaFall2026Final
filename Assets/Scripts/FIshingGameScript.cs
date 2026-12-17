@@ -13,6 +13,7 @@ public class FishingGameScript : MonoBehaviour
     public List<FishClass> Bathy_Fish;
     public List<FishClass> Abyssal_Fish;
     public List<FishClass> Trench_Fish;
+    public List<FishClass> Misc_Collection;
 
     public List<float> Active_FishingPool = new List<float>();
     public FishClass Current_Catch;
@@ -37,13 +38,13 @@ public class FishingGameScript : MonoBehaviour
     [ContextMenu("Set FishingPool to 0")]
     public void Set_Level0_FishPool()
     {
-        SetFishingPool(100, 0, 0, 0, 0);
+        SetFishingPool(100, 0, 0, 0, 0,0);
     }
 
     [ContextMenu("Set FishingPool to 2")]
     public void Set_LevelWack_FishPool()
     {
-        SetFishingPool(40, 30, 10, 0, 0);
+        SetFishingPool(40, 30, 10, 0, 0,0);
     }
 
     public FishClass GetCurrentCatch()
@@ -107,6 +108,8 @@ public class FishingGameScript : MonoBehaviour
         float meso_total = meso * 33;
         float bathy_total = bathy * 33;
         float abyssal_total = abyssal * 33;
+        float misc_total = 20f;
+
 
         if (bathy_total > 0f)
         {
@@ -125,13 +128,13 @@ public class FishingGameScript : MonoBehaviour
             epi_total = Mathf.Round(epi_base * 0.70f);
         }
 
-        SetFishingPool(epi_total, meso_total, bathy_total, abyssal_total, 0f);
+        SetFishingPool(epi_total, meso_total, bathy_total, abyssal_total, 0f, misc_total);
     }
 
 
-    public void SetFishingPool(float Epi_Chance, float Meso_Chance, float Bathy_Chance, float Abyssal_Chance, float Trench_Chance)
+    public void SetFishingPool(float Epi_Chance, float Meso_Chance, float Bathy_Chance, float Abyssal_Chance, float Trench_Chance, float Misc_Chance)
     {
-        float Total_Odds = Epi_Chance + Meso_Chance + Bathy_Chance + Abyssal_Chance + Trench_Chance;
+        float Total_Odds = Epi_Chance + Meso_Chance + Bathy_Chance + Abyssal_Chance + Trench_Chance + Misc_Chance;
 
 
         List<float> chanceList = new List<float>();
@@ -141,6 +144,8 @@ public class FishingGameScript : MonoBehaviour
         chanceList.Add(Bathy_Chance);
         chanceList.Add(Abyssal_Chance);
         chanceList.Add(Trench_Chance);
+        chanceList.Add(Misc_Chance);
+
 
 
         Active_FishingPool = chanceList;
@@ -211,6 +216,10 @@ public class FishingGameScript : MonoBehaviour
                 caughtF = GetRandom_Trench();
                 Debug.Log(caughtF.getName() + " (Trench) " + "["+randomDigit+"]," +   " fish pulled");
                 break;
+            case 5:
+                caughtF = GetRandom_Misc();
+                Debug.Log(caughtF.getName() + " (Misc) " + "[" + randomDigit + "]," + " misc pulled");
+                break;
             default:
                 Debug.Log("Fail to catch");
                 break;
@@ -226,6 +235,8 @@ public class FishingGameScript : MonoBehaviour
     FishClass GetRandom_Bathy() { return Bathy_Fish[Random.Range(0, Bathy_Fish.Count)]; }
     FishClass GetRandom_Abyssal() { return Abyssal_Fish[Random.Range(0, Abyssal_Fish.Count)]; }
     FishClass GetRandom_Trench() { return Trench_Fish[Random.Range(0, Trench_Fish.Count)]; }
+    FishClass GetRandom_Misc() { return Misc_Collection[Random.Range(0, Misc_Collection.Count)]; }
+
     #endregion
 
 

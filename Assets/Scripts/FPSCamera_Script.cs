@@ -13,6 +13,8 @@ public class FPSCamera_Script : MonoBehaviour
     float minViewDistance = 70;
     [SerializeField] private Camera playerCamera;
     PlayerCarry_Script _PlayerCarry_Script;
+    JournalManager _JournalManager;
+
 
     [Header("Zoom Parameters")]
     [SerializeField] private float timeToZoom = 0.3f;
@@ -35,22 +37,28 @@ public class FPSCamera_Script : MonoBehaviour
         {
             _PlayerCarry_Script = PlayerCarry_Script.Instance;
         }
+
+        _JournalManager = JournalManager.Instance;
+
     }
 
     void Update()
     {
-        float mouseX = Input.GetAxisRaw("Mouse X") * Time.deltaTime * sensX;
-        float mouseY = Input.GetAxisRaw("Mouse Y") * Time.deltaTime * sensY;
+        if (!_JournalManager.GetIsJournalOpen())
+        {
+            float mouseX = Input.GetAxisRaw("Mouse X") * Time.deltaTime * sensX;
+            float mouseY = Input.GetAxisRaw("Mouse Y") * Time.deltaTime * sensY;
 
-        yRotation += mouseX;
-        xRotation -= mouseY;
-        xRotation = Mathf.Clamp(xRotation, -85f, minViewDistance);
+            yRotation += mouseX;
+            xRotation -= mouseY;
+            xRotation = Mathf.Clamp(xRotation, -85f, minViewDistance);
 
-        //rotate cam and rotation   
-        transform.rotation = Quaternion.Euler(xRotation, yRotation, 0);
-        orientation.rotation = Quaternion.Euler(0, yRotation, 0);
+            //rotate cam and rotation   
+            transform.rotation = Quaternion.Euler(xRotation, yRotation, 0);
+            orientation.rotation = Quaternion.Euler(0, yRotation, 0);
 
-        HandleZoom();
+            HandleZoom();
+        }
     }
 
     void HandleZoom()
